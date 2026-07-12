@@ -1,0 +1,802 @@
+{
+  "achievements": [
+    {
+      "id": "first_box",
+      "name": "First Steps",
+      "description": "Open your first box",
+      "condition": {"type": "boxes_opened", "value": 1},
+      "reward": 100
+    },
+    {
+      "id": "box_10",
+      "name": "Box Opener",
+      "description": "Open 10 boxes",
+      "condition": {"type": "boxes_opened", "value": 10},
+      "reward": 500
+    },
+    {
+      "id": "box_50",
+      "name": "Box Enthusiast",
+      "description": "Open 50 boxes",
+      "condition": {"type": "boxes_opened", "value": 50},
+      "reward": 2000
+    },
+    {
+      "id": "box_100",
+      "name": "Box Master",
+      "description": "Open 100 boxes",
+      "condition": {"type": "boxes_opened", "value": 100},
+      "reward": 5000
+    },
+    {
+      "id": "box_500",
+      "name": "Box Legend",
+      "description": "Open 500 boxes",
+      "condition": {"type": "boxes_opened", "value": 500},
+      "reward": 25000
+    },
+    {
+      "id": "box_1000",
+      "name": "Box God",
+      "description": "Open 1000 boxes",
+      "condition": {"type": "boxes_opened", "value": 1000},
+      "reward": 100000
+    },
+    {
+      "id": "first_rare",
+      "name": "Rare Find",
+      "description": "Get your first Rare item",
+      "condition": {"type": "rarity_obtained", "value": "Rare"},
+      "reward": 200
+    },
+    {
+      "id": "first_epic",
+      "name": "Epic Discovery",
+      "description": "Get your first Epic item",
+      "condition": {"type": "rarity_obtained", "value": "Epic"},
+      "reward": 1000
+    },
+    {
+      "id": "first_legendary",
+      "name": "Legendary Hunter",
+      "description": "Get your first Legendary item",
+      "condition": {"type": "rarity_obtained", "value": "Legendary"},
+      "reward": 5000
+    },
+    {
+      "id": "first_mythic",
+      "name": "Mythic Seeker",
+      "description": "Get your first Mythic item",
+      "condition": {"type": "rarity_obtained", "value": "Mythic"},
+      "reward": 25000
+    },
+    {
+      "id": "first_ancient",
+      "name": "Ancient Awakener",
+      "description": "Get your first Ancient item",
+      "condition": {"type": "rarity_obtained", "value": "Ancient"},
+      "reward": 100000
+    },
+    {
+      "id": "first_divine",
+      "name": "Divine Touch",
+      "description": "Get your first Divine item",
+      "condition": {"type": "rarity_obtained", "value": "Divine"},
+      "reward": 500000
+    },
+    {
+      "id": "first_celestial",
+      "name": "Celestial Being",
+      "description": "Get your first Celestial item",
+      "condition": {"type": "rarity_obtained", "value": "Celestial"},
+      "reward": 2000000
+    },
+    {
+      "id": "first_secret",
+      "name": "Secret Keeper",
+      "description": "Get your first Secret item",
+      "condition": {"type": "rarity_obtained", "value": "Secret"},
+      "reward": 10000000
+    },
+    {
+      "id": "collect_10",
+      "name": "Beginner Collector",
+      "description": "Collect 10 different items",
+      "condition": {"type": "items_collected", "value": 10},
+      "reward": 300
+    },
+    {
+      "id": "collect_50",
+      "name": "Collector",
+      "description": "Collect 50 different items",
+      "condition": {"type": "items_collected", "value": 50},
+      "reward": 2000
+    },
+    {
+      "id": "collect_100",
+      "name": "Master Collector",
+      "description": "Collect 100 different items",
+      "condition": {"type": "items_collected", "value": 100},
+      "reward": 10000
+    },
+    {
+      "id": "collect_200",
+      "name": "Grand Collector",
+      "description": "Collect 200 different items",
+      "condition": {"type": "items_collected", "value": 200},
+      "reward": 50000
+    },
+    {
+      "id": "millionaire",
+      "name": "Millionaire",
+      "description": "Have 1,000,000 coins",
+      "condition": {"type": "coin_balance", "value": 1000000},
+      "reward": 100000
+    },
+    {
+      "id": "billionaire",
+      "name": "Billionaire",
+      "description": "Have 1,000,000,000 coins",
+      "condition": {"type": "coin_balance", "value": 1000000000},
+      "reward": 10000000
+    },
+    {
+      "id": "sell_10",
+      "name": "First Sale",
+      "description": "Sell 10 items",
+      "condition": {"type": "items_sold", "value": 10},
+      "reward": 200
+    },
+    {
+      "id": "sell_100",
+      "name": "Merchant",
+      "description": "Sell 100 items",
+      "condition": {"type": "items_sold", "value": 100},
+      "reward": 2000
+    },
+    {
+      "id": "sell_500",
+      "name": "Master Merchant",
+      "description": "Sell 500 items",
+      "condition": {"type": "items_sold", "value": 500},
+      "reward": 10000
+    },
+    {
+      "id": "lucky_day",
+      "name": "Lucky Day",
+      "description": "Get 3 Legendary items in one day",
+      "condition": {"type": "daily_rarity", "rarity": "Legendary", "count": 3},
+      "reward": 15000
+    },
+    {
+      "id": "ultra_lucky",
+      "name": "Ultra Lucky",
+      "description": "Get a Celestial or Secret item",
+      "condition": {"type": "rarity_obtained", "value": ["Celestial", "Secret"]},
+      "reward": 5000000
+    },
+    {
+      "id": "completion_25",
+      "name": "Quarter Master",
+      "description": "Complete 25% of collection",
+      "condition": {"type": "collection_percentage", "value": 25},
+      "reward": 50000
+    },
+    {
+      "id": "completion_50",
+      "name": "Half Way There",
+      "description": "Complete 50% of collection",
+      "condition": {"type": "collection_percentage", "value": 50},
+      "reward": 200000
+    },
+    {
+      "id": "completion_75",
+      "name": "Almost There",
+      "description": "Complete 75% of collection",
+      "condition": {"type": "collection_percentage", "value": 75},
+      "reward": 1000000
+    },
+    {
+      "id": "completion_100",
+      "name": "Completionist",
+      "description": "Complete 100% of collection",
+      "condition": {"type": "collection_percentage", "value": 100},
+      "reward": 10000000
+    },
+    {
+      "id": "rarity_master_common",
+      "name": "Common Master",
+      "description": "Collect all Common items",
+      "condition": {"type": "rarity_complete", "value": "Common"},
+      "reward": 5000
+    },
+    {
+      "id": "rarity_master_uncommon",
+      "name": "Uncommon Master",
+      "description": "Collect all Uncommon items",
+      "condition": {"type": "rarity_complete", "value": "Uncommon"},
+      "reward": 15000
+    },
+    {
+      "id": "rarity_master_rare",
+      "name": "Rare Master",
+      "description": "Collect all Rare items",
+      "condition": {"type": "rarity_complete", "value": "Rare"},
+      "reward": 50000
+    },
+    {
+      "id": "spend_1000",
+      "name": "Big Spender",
+      "description": "Spend 1,000 coins",
+      "condition": {"type": "coins_spent", "value": 1000},
+      "reward": 500
+    },
+    {
+      "id": "spend_100000",
+      "name": "High Roller",
+      "description": "Spend 100,000 coins",
+      "condition": {"type": "coins_spent", "value": 100000},
+      "reward": 25000
+    },
+    {
+      "id": "spend_1000000",
+      "name": "Whale",
+      "description": "Spend 1,000,000 coins",
+      "condition": {"type": "coins_spent", "value": 1000000},
+      "reward": 250000
+    },
+    {
+      "id": "earn_10000",
+      "name": "First Profit",
+      "description": "Earn 10,000 coins total",
+      "condition": {"type": "coins_earned", "value": 10000},
+      "reward": 1000
+    },
+    {
+      "id": "earn_1000000",
+      "name": "Profit Master",
+      "description": "Earn 1,000,000 coins total",
+      "condition": {"type": "coins_earned", "value": 1000000},
+      "reward": 50000
+    },
+    {
+      "id": "daily_streak_3",
+      "name": "Consistent",
+      "description": "Login for 3 days in a row",
+      "condition": {"type": "daily_streak", "value": 3},
+      "reward": 1000
+    },
+    {
+      "id": "daily_streak_7",
+      "name": "Dedicated",
+      "description": "Login for 7 days in a row",
+      "condition": {"type": "daily_streak", "value": 7},
+      "reward": 5000
+    },
+    {
+      "id": "daily_streak_30",
+      "name": "Loyal",
+      "description": "Login for 30 days in a row",
+      "condition": {"type": "daily_streak", "value": 30},
+      "reward": 50000
+    },
+    {
+      "id": "play_hour",
+      "name": "Time Well Spent",
+      "description": "Play for 1 hour",
+      "condition": {"type": "play_time", "value": 3600},
+      "reward": 500
+    },
+    {
+      "id": "play_10_hours",
+      "name": "Dedicated Player",
+      "description": "Play for 10 hours",
+      "condition": {"type": "play_time", "value": 36000},
+      "reward": 5000
+    },
+    {
+      "id": "play_100_hours",
+      "name": "True Fan",
+      "description": "Play for 100 hours",
+      "condition": {"type": "play_time", "value": 360000},
+      "reward": 50000
+    },
+    {
+      "id": "category_food",
+      "name": "Foodie",
+      "description": "Collect 20 Food items",
+      "condition": {"type": "category_collected", "category": "Food", "value": 20},
+      "reward": 2000
+    },
+    {
+      "id": "category_animals",
+      "name": "Animal Lover",
+      "description": "Collect 20 Animal items",
+      "condition": {"type": "category_collected", "category": "Animals", "value": 20},
+      "reward": 2000
+    },
+    {
+      "id": "category_fantasy",
+      "name": "Fantasy Fan",
+      "description": "Collect 20 Fantasy items",
+      "condition": {"type": "category_collected", "category": "Fantasy", "value": 20},
+      "reward": 2000
+    },
+    {
+      "id": "category_space",
+      "name": "Space Explorer",
+      "description": "Collect 15 Space items",
+      "condition": {"type": "category_collected", "category": "Space", "value": 15},
+      "reward": 3000
+    },
+    {
+      "id": "basic_box_master",
+      "name": "Basic Box Master",
+      "description": "Open 100 Basic Boxes",
+      "condition": {"type": "specific_box_opened", "box": "basic", "value": 100},
+      "reward": 3000
+    },
+    {
+      "id": "secret_box_master",
+      "name": "Secret Box Master",
+      "description": "Open 10 Secret Boxes",
+      "condition": {"type": "specific_box_opened", "box": "secret", "value": 10},
+      "reward": 1000000
+    },
+    {
+      "id": "high_value",
+      "name": "High Value",
+      "description": "Get an item worth 1,000,000+",
+      "condition": {"type": "highest_value", "value": 1000000},
+      "reward": 100000
+    },
+    {
+      "id": "duplicate_master",
+      "name": "Duplicate Master",
+      "description": "Have 100 duplicates of one item",
+      "condition": {"type": "max_duplicates", "value": 100},
+      "reward": 10000
+    },
+    {
+      "id": "sell_all_common",
+      "name": "Common Cleanup",
+      "description": "Sell 100 Common items",
+      "condition": {"type": "rarity_sold", "rarity": "Common", "value": 100},
+      "reward": 2000
+    },
+    {
+      "id": "sell_all_uncommon",
+      "name": "Uncommon Cleanup",
+      "description": "Sell 50 Uncommon items",
+      "condition": {"type": "rarity_sold", "rarity": "Uncommon", "value": 50},
+      "reward": 3000
+    },
+    {
+      "id": "total_items_500",
+      "name": "Hoarder",
+      "description": "Have 500 total items in inventory",
+      "condition": {"type": "total_inventory", "value": 500},
+      "reward": 10000
+    },
+    {
+      "id": "total_items_1000",
+      "name": "Master Hoarder",
+      "description": "Have 1000 total items in inventory",
+      "condition": {"type": "total_inventory", "value": 1000},
+      "reward": 50000
+    },
+    {
+      "id": "box_variety",
+      "name": "Box Variety",
+      "description": "Open 5 different types of boxes",
+      "condition": {"type": "box_types_opened", "value": 5},
+      "reward": 3000
+    },
+    {
+      "id": "box_variety_all",
+      "name": "Box Collector",
+      "description": "Open all types of boxes",
+      "condition": {"type": "box_types_opened", "value": 14},
+      "reward": 50000
+    },
+    {
+      "id": "quick_start",
+      "name": "Quick Start",
+      "description": "Open 10 boxes in your first hour",
+      "condition": {"type": "boxes_first_hour", "value": 10},
+      "reward": 1000
+    },
+    {
+      "id": "rarity_streak_legendary",
+      "name": "Legendary Streak",
+      "description": "Get 5 Legendary items in 10 box opens",
+      "condition": {"type": "rarity_streak", "rarity": "Legendary", "in_opens": 10, "count": 5},
+      "reward": 25000
+    },
+    {
+      "id": "value_total_10m",
+      "name": "Treasure Hunter",
+      "description": "Total value of inventory exceeds 10,000,000",
+      "condition": {"type": "total_inventory_value", "value": 10000000},
+      "reward": 100000
+    },
+    {
+      "id": "category_complete_food",
+      "name": "Food Completionist",
+      "description": "Collect all Food items",
+      "condition": {"type": "category_complete", "category": "Food"},
+      "reward": 20000
+    },
+    {
+      "id": "category_complete_animals",
+      "name": "Animal Completionist",
+      "description": "Collect all Animal items",
+      "condition": {"type": "category_complete", "category": "Animals"},
+      "reward": 20000
+    },
+    {
+      "id": "first_mythic_box",
+      "name": "Mythic Box Opener",
+      "description": "Open your first Mythic Box",
+      "condition": {"type": "first_box_opened", "box": "myth"},
+      "reward": 10000
+    },
+    {
+      "id": "first_cosmic_box",
+      "name": "Cosmic Box Opener",
+      "description": "Open your first Cosmic Box",
+      "condition": {"type": "first_box_opened", "box": "cosmic"},
+      "reward": 50000
+    },
+    {
+      "id": "first_secret_box",
+      "name": "Secret Box Opener",
+      "description": "Open your first Secret Box",
+      "condition": {"type": "first_box_opened", "box": "secret"},
+      "reward": 500000
+    },
+    {
+      "id": "sell_duplicate_50",
+      "name": "Duplicate Seller",
+      "description": "Sell 50 duplicate items",
+      "condition": {"type": "duplicates_sold", "value": 50},
+      "reward": 3000
+    },
+    {
+      "id": "achievement_10",
+      "name": "Achievement Hunter",
+      "description": "Unlock 10 achievements",
+      "condition": {"type": "achievements_unlocked", "value": 10},
+      "reward": 2000
+    },
+    {
+      "id": "achievement_50",
+      "name": "Master Achiever",
+      "description": "Unlock 50 achievements",
+      "condition": {"type": "achievements_unlocked", "value": 50},
+      "reward": 20000
+    },
+    {
+      "id": "achievement_100",
+      "name": "Achievement God",
+      "description": "Unlock 100 achievements",
+      "condition": {"type": "achievements_unlocked", "value": 100},
+      "reward": 100000
+    },
+    {
+      "id": "no_sell_streak",
+      "name": "Collector Spirit",
+      "description": "Don't sell anything for 50 box opens",
+      "condition": {"type": "no_sell_streak", "value": 50},
+      "reward": 5000
+    },
+    {
+      "id": "rare_from_basic",
+      "name": "Basic Luck",
+      "description": "Get a Rare item from Basic Box",
+      "condition": {"type": "rarity_from_box", "box": "basic", "rarity": "Rare"},
+      "reward": 500
+    },
+    {
+      "id": "legendary_from_basic",
+      "name": "Basic Miracle",
+      "description": "Get a Legendary item from Basic Box",
+      "condition": {"type": "rarity_from_box", "box": "basic", "rarity": "Legendary"},
+      "reward": 10000
+    },
+    {
+      "id": "secret_from_rare",
+      "name": "Rare Miracle",
+      "description": "Get a Secret item from Rare Box",
+      "condition": {"type": "rarity_from_box", "box": "rare", "rarity": "Secret"},
+      "reward": 5000000
+    },
+    {
+      "id": "inventory_full_100",
+      "name": "Full Inventory",
+      "description": "Reach 100 unique items",
+      "condition": {"type": "unique_items", "value": 100},
+      "reward": 10000
+    },
+    {
+      "id": "inventory_full_200",
+      "name": "Massive Inventory",
+      "description": "Reach 200 unique items",
+      "condition": {"type": "unique_items", "value": 200},
+      "reward": 50000
+    },
+    {
+      "id": "speed_collector",
+      "name": "Speed Collector",
+      "description": "Collect 50 items in 24 hours",
+      "condition": {"type": "speed_collect", "value": 50, "hours": 24},
+      "reward": 5000
+    },
+    {
+      "id": "box_spree",
+      "name": "Box Spree",
+      "description": "Open 50 boxes in one session",
+      "condition": {"type": "boxes_session", "value": 50},
+      "reward": 5000
+    },
+    {
+      "id": "profit_session",
+      "name": "Profit Session",
+      "description": "Earn 100,000 coins in one session",
+      "condition": {"type": "profit_session", "value": 100000},
+      "reward": 10000
+    },
+    {
+      "id": "rarity_balance",
+      "name": "Balanced Collector",
+      "description": "Have at least 10 items of each rarity (Common to Epic)",
+      "condition": {"type": "rarity_balance", "rarities": ["Common", "Uncommon", "Rare", "Epic"], "count": 10},
+      "reward": 5000
+    },
+    {
+      "id": "category_variety",
+      "name": "Category Explorer",
+      "description": "Collect items from 10 different categories",
+      "condition": {"type": "category_variety", "value": 10},
+      "reward": 3000
+    },
+    {
+      "id": "category_variety_all",
+      "name": "Universal Collector",
+      "description": "Collect items from all categories",
+      "condition": {"type": "category_variety", "value": 30},
+      "reward": 50000
+    },
+    {
+      "id": "daily_reward_7",
+      "name": "Weekly Reward",
+      "description": "Claim daily reward 7 times",
+      "condition": {"type": "daily_rewards_claimed", "value": 7},
+      "reward": 5000
+    },
+    {
+      "id": "daily_reward_30",
+      "name": "Monthly Reward",
+      "description": "Claim daily reward 30 times",
+      "condition": {"type": "daily_rewards_claimed", "value": 30},
+      "reward": 30000
+    },
+    {
+      "id": "high_value_sell",
+      "name": "Big Sale",
+      "description": "Sell an item worth 100,000+",
+      "condition": {"type": "high_value_sell", "value": 100000},
+      "reward": 10000
+    },
+    {
+      "id": "total_sell_value_1m",
+      "name": "Sales Master",
+      "description": "Total sell value reaches 1,000,000",
+      "condition": {"type": "total_sell_value", "value": 1000000},
+      "reward": 20000
+    },
+    {
+      "id": "box_cost_100k",
+      "name": "Big Investment",
+      "description": "Buy a box costing 100,000+",
+      "condition": {"type": "box_cost", "value": 100000},
+      "reward": 10000
+    },
+    {
+      "id": "box_cost_1m",
+      "name": "Huge Investment",
+      "description": "Buy a box costing 1,000,000+",
+      "condition": {"type": "box_cost", "value": 1000000},
+      "reward": 100000
+    },
+    {
+      "id": "lucky_streak_3",
+      "name": "Lucky Streak",
+      "description": "Get 3 items above Rare rarity in a row",
+      "condition": {"type": "lucky_streak", "value": 3},
+      "reward": 5000
+    },
+    {
+      "id": "unlucky_streak_10",
+      "name": "Unlucky Day",
+      "description": "Get 10 Common items in a row",
+      "condition": {"type": "unlucky_streak", "value": 10},
+      "reward": 1000
+    },
+    {
+      "id": "collection_speed_100",
+      "name": "Fast Collector",
+      "description": "Reach 100 collection in under 100 box opens",
+      "condition": {"type": "collection_speed", "collection": 100, "opens": 100},
+      "reward": 10000
+    },
+    {
+      "id": "efficiency_master",
+      "name": "Efficiency Master",
+      "description": "Collection percentage > box opens percentage",
+      "condition": {"type": "efficiency_master"},
+      "reward": 5000
+    },
+    {
+      "id": "coin_flipper",
+      "name": "Coin Flipper",
+      "description": "Sell and buy in the same session 10 times",
+      "condition": {"type": "coin_flipper", "value": 10},
+      "reward": 2000
+    },
+    {
+      "id": "session_marathon",
+      "name": "Session Marathon",
+      "description": "Play for 3 hours in one session",
+      "condition": {"type": "session_time", "value": 10800},
+      "reward": 5000
+    },
+    {
+      "id": "early_bird",
+      "name": "Early Bird",
+      "description": "Open a box before 6 AM",
+      "condition": {"type": "time_based", "hour_before": 6},
+      "reward": 500
+    },
+    {
+      "id": "night_owl",
+      "name": "Night Owl",
+      "description": "Open a box after midnight",
+      "condition": {"type": "time_based", "hour_after": 0},
+      "reward": 500
+    },
+    {
+      "id": "weekend_warrior",
+      "name": "Weekend Warrior",
+      "description": "Open 100 boxes on weekend",
+      "condition": {"type": "weekend_boxes", "value": 100},
+      "reward": 5000
+    },
+    {
+      "id": "monday_morning",
+      "name": "Monday Morning",
+      "description": "Open a box on Monday",
+      "condition": {"type": "weekday_opened", "day": "Monday"},
+      "reward": 200
+    },
+    {
+      "id": "all_weekdays",
+      "name": "Week Warrior",
+      "description": "Open boxes on all 7 days of the week",
+      "condition": {"type": "all_weekdays"},
+      "reward": 3000
+    },
+    {
+      "id": "box_addict",
+      "name": "Box Addict",
+      "description": "Open 200 boxes in one day",
+      "condition": {"type": "daily_boxes", "value": 200},
+      "reward": 20000
+    },
+    {
+      "id": "patient_collector",
+      "name": "Patient Collector",
+      "description": "Play for 7 days before selling anything",
+      "condition": {"type": "patient_collector", "days": 7},
+      "reward": 10000
+    },
+    {
+      "id": "impulse_buyer",
+      "name": "Impulse Buyer",
+      "description": "Buy 10 boxes in 1 minute",
+      "condition": {"type": "impulse_buy", "value": 10},
+      "reward": 1000
+    },
+    {
+      "id": "minimalist",
+      "name": "Minimalist",
+      "description": "Sell everything you own",
+      "condition": {"type": "minimalist"},
+      "reward": 5000
+    },
+    {
+      "id": "maximalist",
+      "name": "Maximalist",
+      "description": "Never sell anything for 100 box opens",
+      "condition": {"type": "maximalist", "value": 100},
+      "reward": 10000
+    },
+    {
+      "id": "rarity_hunter_common",
+      "name": "Common Hunter",
+      "description": "Get 100 Common items",
+      "condition": {"type": "rarity_count", "rarity": "Common", "value": 100},
+      "reward": 1000
+    },
+    {
+      "id": "rarity_hunter_legendary",
+      "name": "Legendary Hunter",
+      "description": "Get 10 Legendary items",
+      "condition": {"type": "rarity_count", "rarity": "Legendary", "value": 10},
+      "reward": 20000
+    },
+    {
+      "id": "value_average_1000",
+      "name": "Quality Collector",
+      "description": "Average item value > 1000",
+      "condition": {"type": "average_value", "value": 1000},
+      "reward": 5000
+    },
+    {
+      "id": "value_average_10000",
+      "name": "Premium Collector",
+      "description": "Average item value > 10000",
+      "condition": {"type": "average_value", "value": 10000},
+      "reward": 50000
+    },
+    {
+      "id": "first_profit",
+      "name": "First Profit",
+      "description": "Sell an item for more than you paid",
+      "condition": {"type": "first_profit"},
+      "reward": 500
+    },
+    {
+      "id": "trade_master",
+      "name": "Trade Master",
+      "description": "Buy and sell 1000 items total",
+      "condition": {"type": "trade_total", "value": 1000},
+      "reward": 20000
+    },
+    {
+      "id": "box_specialist_basic",
+      "name": "Basic Specialist",
+      "description": "80% of your opens are Basic Boxes",
+      "condition": {"type": "box_specialist", "box": "basic", "percentage": 80},
+      "reward": 2000
+    },
+    {
+      "id": "box_specialist_secret",
+      "name": "Secret Specialist",
+      "description": "Open 50 Secret Boxes",
+      "condition": {"type": "box_specialist", "box": "secret", "count": 50},
+      "reward": 5000000
+    },
+    {
+      "id": "completion_rarity_epic",
+      "name": "Epic Completion",
+      "description": "Complete all Epic rarity items",
+      "condition": {"type": "rarity_complete", "value": "Epic"},
+      "reward": 100000
+    },
+    {
+      "id": "completion_rarity_legendary",
+      "name": "Legendary Completion",
+      "description": "Complete all Legendary rarity items",
+      "condition": {"type": "rarity_complete", "value": "Legendary"},
+      "reward": 500000
+    },
+    {
+      "id": "true_completionist",
+      "name": "True Completionist",
+      "description": "Complete 100% of collection including all rarities",
+      "condition": {"type": "true_completionist"},
+      "reward": 100000000
+    }
+  ]
+}

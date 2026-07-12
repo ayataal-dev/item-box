@@ -1,0 +1,76 @@
+{
+  "coin": 50650,
+  "inventory": {
+    "item_0092": 1,
+    "item_0025": 1,
+    "item_0045": 1,
+    "item_0051": 1
+  },
+  "collection": [
+    "item_0092",
+    "item_0025",
+    "item_0045",
+    "item_0051"
+  ],
+  "achievements": [
+    "lucky_day",
+    "earn_10000",
+    "night_owl",
+    "minimalist",
+    "efficiency_master",
+    "first_epic",
+    "spend_1000",
+    "first_legendary",
+    "value_average_1000",
+    "first_mythic",
+    "achievement_10"
+  ],
+  "settings": {
+    "sound_enabled": true,
+    "animation_enabled": true,
+    "theme": "dark"
+  },
+  "statistics": {
+    "total_boxes_opened": 0,
+    "total_coin_earned": 65150,
+    "coin_spent": 15500,
+    "highest_value_item": 20506,
+    "most_opened_box": "",
+    "most_common_rarity": "",
+    "most_rare_rarity": "",
+    "play_time": 180,
+    "items_collected": 4,
+    "items_sold": 0,
+    "daily_boxes_opened": 4,
+    "session_boxes_opened": 0,
+    "box_opened_counts": {
+      "rare": 1,
+      "epic": 1,
+      "legendary": 1,
+      "halloween": 1
+    },
+    "rarity_counts": {
+      "Uncommon": 1,
+      "Epic": 1,
+      "Legendary": 1,
+      "Mythic": 1
+    },
+    "daily_rarity_counts": {
+      "Uncommon": 1,
+      "Epic": 1,
+      "Legendary": 1,
+      "Mythic": 1
+    },
+    "category_counts": {},
+    "total_sell_value": 0,
+    "daily_rewards_claimed": 1,
+    "daily_streak": 1,
+    "last_daily_reward": null,
+    "achievements_unlocked": 11
+  },
+  "daily_reward": {
+    "last_claimed": "2026-07-12",
+    "streak": 1
+  },
+  "session_start": "2026-07-12T13:56:44.380348"
+}

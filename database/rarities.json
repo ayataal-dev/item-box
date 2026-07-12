@@ -1,0 +1,84 @@
+{
+  "rarities": [
+    {
+      "name": "Common",
+      "color": "#808080",
+      "icon": "⚪",
+      "probability": 40,
+      "animation_speed": "fast",
+      "particle_count": 5
+    },
+    {
+      "name": "Uncommon",
+      "color": "#00FF00",
+      "icon": "🟢",
+      "probability": 25,
+      "animation_speed": "fast",
+      "particle_count": 8
+    },
+    {
+      "name": "Rare",
+      "color": "#0080FF",
+      "icon": "🔵",
+      "probability": 15,
+      "animation_speed": "medium",
+      "particle_count": 12
+    },
+    {
+      "name": "Epic",
+      "color": "#8000FF",
+      "icon": "🟣",
+      "probability": 8,
+      "animation_speed": "medium",
+      "particle_count": 15
+    },
+    {
+      "name": "Legendary",
+      "color": "#FFD700",
+      "icon": "🟡",
+      "probability": 5,
+      "animation_speed": "slow",
+      "particle_count": 20
+    },
+    {
+      "name": "Mythic",
+      "color": "#FF4500",
+      "icon": "🔶",
+      "probability": 3,
+      "animation_speed": "slow",
+      "particle_count": 25
+    },
+    {
+      "name": "Ancient",
+      "color": "#8B4513",
+      "icon": "🟤",
+      "probability": 2,
+      "animation_speed": "very_slow",
+      "particle_count": 30
+    },
+    {
+      "name": "Divine",
+      "color": "#FF69B4",
+      "icon": "💖",
+      "probability": 1.5,
+      "animation_speed": "very_slow",
+      "particle_count": 35
+    },
+    {
+      "name": "Celestial",
+      "color": "#00FFFF",
+      "icon": "✨",
+      "probability": 0.4,
+      "animation_speed": "ultra_slow",
+      "particle_count": 40
+    },
+    {
+      "name": "Secret",
+      "color": "#FF0000",
+      "icon": "🔴",
+      "probability": 0.1,
+      "animation_speed": "ultra_slow",
+      "particle_count": 50
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "boxes": [
+    {
+      "id": "basic",
+      "name": "Basic Box",
+      "price": 100,
+      "rarity_weights": {
+        "Common": 50,
+        "Uncommon": 30,
+        "Rare": 15,
+        "Epic": 4,
+        "Legendary": 1
+      },
+      "allowed_categories": ["Food", "Animals", "Random Objects"]
+    },
+    {
+      "id": "rare",
+      "name": "Rare Box",
+      "price": 500,
+      "rarity_weights": {
+        "Common": 30,
+        "Uncommon": 35,
+        "Rare": 25,
+        "Epic": 8,
+        "Legendary": 2
+      },
+      "allowed_categories": ["Food", "Animals", "Plants", "Sports", "Music"]
+    },
+    {
+      "id": "epic",
+      "name": "Epic Box",
+      "price": 2000,
+      "rarity_weights": {
+        "Uncommon": 20,
+        "Rare": 35,
+        "Epic": 30,
+        "Legendary": 12,
+        "Mythic": 3
+      },
+      "allowed_categories": ["Fantasy", "Magic", "Weapons", "Monsters", "Technology"]
+    },
+    {
+      "id": "legendary",
+      "name": "Legendary Box",
+      "price": 10000,
+      "rarity_weights": {
+        "Rare": 20,
+        "Epic": 35,
+        "Legendary": 30,
+        "Mythic": 12,
+        "Ancient": 3
+      },
+      "allowed_categories": ["Fantasy", "Magic", "Weapons", "Monsters", "Space", "Ancient Relics"]
+    },
+    {
+      "id": "myth",
+      "name": "Myth Box",
+      "price": 50000,
+      "rarity_weights": {
+        "Epic": 20,
+        "Legendary": 30,
+        "Mythic": 30,
+        "Ancient": 15,
+        "Divine": 5
+      },
+      "allowed_categories": ["Fantasy", "Magic", "Space", "Ancient Relics", "Mythology", "Dragon"]
+    },
+    {
+      "id": "cosmic",
+      "name": "Cosmic Box",
+      "price": 200000,
+      "rarity_weights": {
+        "Legendary": 20,
+        "Mythic": 30,
+        "Ancient": 25,
+        "Divine": 20,
+        "Celestial": 5
+      },
+      "allowed_categories": ["Space", "Cosmic Objects", "Aliens", "Treasure", "Dragon"]
+    },
+    {
+      "id": "meme",
+      "name": "Meme Box",
+      "price": 1000,
+      "rarity_weights": {
+        "Common": 25,
+        "Uncommon": 30,
+        "Rare": 25,
+        "Epic": 15,
+        "Legendary": 5
+      },
+      "allowed_categories": ["Memes", "Internet", "Funny Objects"]
+    },
+    {
+      "id": "animal",
+      "name": "Animal Box",
+      "price": 1500,
+      "rarity_weights": {
+        "Common": 30,
+        "Uncommon": 30,
+        "Rare": 25,
+        "Epic": 12,
+        "Legendary": 3
+      },
+      "allowed_categories": ["Animals", "Pets", "Ocean", "Dinosaurs"]
+    },
+    {
+      "id": "food",
+      "name": "Food Box",
+      "price": 800,
+      "rarity_weights": {
+        "Common": 40,
+        "Uncommon": 30,
+        "Rare": 20,
+        "Epic": 8,
+        "Legendary": 2
+      },
+      "allowed_categories": ["Food"]
+    },
+    {
+      "id": "fantasy",
+      "name": "Fantasy Box",
+      "price": 5000,
+      "rarity_weights": {
+        "Rare": 25,
+        "Epic": 35,
+        "Legendary": 25,
+        "Mythic": 12,
+        "Ancient": 3
+      },
+      "allowed_categories": ["Fantasy", "Magic", "Mythology", "Dragon"]
+    },
+    {
+      "id": "robot",
+      "name": "Robot Box",
+      "price": 8000,
+      "rarity_weights": {
+        "Rare": 30,
+        "Epic": 35,
+        "Legendary": 25,
+        "Mythic": 8,
+        "Ancient": 2
+      },
+      "allowed_categories": ["Robots", "Technology", "Vehicles"]
+    },
+    {
+      "id": "halloween",
+      "name": "Halloween Box",
+      "price": 3000,
+      "rarity_weights": {
+        "Uncommon": 25,
+        "Rare": 35,
+        "Epic": 25,
+        "Legendary": 12,
+        "Mythic": 3
+      },
+      "allowed_categories": ["Monsters", "Fantasy", "Magic"]
+    },
+    {
+      "id": "christmas",
+      "name": "Christmas Box",
+      "price": 2500,
+      "rarity_weights": {
+        "Common": 25,
+        "Uncommon": 30,
+        "Rare": 25,
+        "Epic": 15,
+        "Legendary": 5
+      },
+      "allowed_categories": ["Food", "Fantasy", "Magic", "Treasure"]
+    },
+    {
+      "id": "secret",
+      "name": "Secret Box",
+      "price": 1000000,
+      "rarity_weights": {
+        "Ancient": 30,
+        "Divine": 35,
+        "Celestial": 25,
+        "Secret": 10
+      },
+      "allowed_categories": ["Cosmic Objects", "Impossible Objects", "Aliens", "Treasure"]
+    }
+  ]
+}

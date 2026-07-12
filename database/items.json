@@ -1,0 +1,6424 @@
+{
+  "items": [
+    {
+      "name": "King Crystal",
+      "id": "item_0001",
+      "rarity": "Uncommon",
+      "value": 51,
+      "description": "A uncommon food item with mysterious powers.",
+      "image": "food/king_crystal.png",
+      "category": "Food",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 39
+    },
+    {
+      "name": "Moon Book",
+      "id": "item_0002",
+      "rarity": "Uncommon",
+      "value": 105,
+      "description": "The Moon Book glows with uncommon energy.",
+      "image": "food/moon_book.png",
+      "category": "Food",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 63
+    },
+    {
+      "name": "Volcano Feather",
+      "id": "item_0003",
+      "rarity": "Uncommon",
+      "value": 111,
+      "description": "Only the worthy can wield this Volcano Feather.",
+      "image": "food/volcano_feather.png",
+      "category": "Food",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 84
+    },
+    {
+      "name": "Moon Wing",
+      "id": "item_0004",
+      "rarity": "Uncommon",
+      "value": 89,
+      "description": "A rare find from the Food realm.",
+      "image": "food/moon_wing.png",
+      "category": "Food",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 54
+    },
+    {
+      "name": "Chaotic Bread",
+      "id": "item_0005",
+      "rarity": "Rare",
+      "value": 281,
+      "description": "A rare food item with mysterious powers.",
+      "image": "food/chaotic_bread.png",
+      "category": "Food",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 185
+    },
+    {
+      "name": "Flying Roll",
+      "id": "item_0006",
+      "rarity": "Common",
+      "value": 21,
+      "description": "Only the worthy can wield this Flying Roll.",
+      "image": "food/flying_roll.png",
+      "category": "Food",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 14
+    },
+    {
+      "name": "Chaotic Frog",
+      "id": "item_0007",
+      "rarity": "Common",
+      "value": 46,
+      "description": "Only the worthy can wield this Chaotic Frog.",
+      "image": "food/chaotic_frog.png",
+      "category": "Food",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 27
+    },
+    {
+      "name": "Mysterious Berry",
+      "id": "item_0008",
+      "rarity": "Common",
+      "value": 19,
+      "description": "This Mysterious Berry is highly sought after by collectors.",
+      "image": "food/mysterious_berry.png",
+      "category": "Food",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 14
+    },
+    {
+      "name": "Cursed Tree",
+      "id": "item_0009",
+      "rarity": "Uncommon",
+      "value": 133,
+      "description": "A uncommon food item with mysterious powers.",
+      "image": "food/cursed_tree.png",
+      "category": "Food",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 85
+    },
+    {
+      "name": "King Leaf",
+      "id": "item_0010",
+      "rarity": "Legendary",
+      "value": 3980,
+      "description": "A rare find from the Animals realm.",
+      "image": "animals/king_leaf.png",
+      "category": "Animals",
+      "box": [
+        "legendary",
+        "myth",
+        "fantasy",
+        "cosmic",
+        "robot"
+      ],
+      "sell_price": 2111
+    },
+    {
+      "name": "Quantum Rice",
+      "id": "item_0011",
+      "rarity": "Common",
+      "value": 9,
+      "description": "A rare find from the Animals realm.",
+      "image": "animals/quantum_rice.png",
+      "category": "Animals",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 7
+    },
+    {
+      "name": "Mechanical Wrap",
+      "id": "item_0012",
+      "rarity": "Common",
+      "value": 6,
+      "description": "Ancient texts mention this animals artifact.",
+      "image": "animals/mechanical_wrap.png",
+      "category": "Animals",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 3
+    },
+    {
+      "name": "Mysterious Fish",
+      "id": "item_0013",
+      "rarity": "Uncommon",
+      "value": 113,
+      "description": "Legends say this animals item can change destiny.",
+      "image": "animals/mysterious_fish.png",
+      "category": "Animals",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 56
+    },
+    {
+      "name": "Moon Spoon",
+      "id": "item_0014",
+      "rarity": "Rare",
+      "value": 271,
+      "description": "This Moon Spoon is highly sought after by collectors.",
+      "image": "animals/moon_spoon.png",
+      "category": "Animals",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 155
+    },
+    {
+      "name": "Bound Burger",
+      "id": "item_0015",
+      "rarity": "Rare",
+      "value": 272,
+      "description": "The Bound Burger glows with rare energy.",
+      "image": "animals/bound_burger.png",
+      "category": "Animals",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 168
+    },
+    {
+      "name": "Invisible Fruit",
+      "id": "item_0016",
+      "rarity": "Common",
+      "value": 18,
+      "description": "A common treasure from beyond the stars.",
+      "image": "animals/invisible_fruit.png",
+      "category": "Animals",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 11
+    },
+    {
+      "name": "Mysterious Pie",
+      "id": "item_0017",
+      "rarity": "Epic",
+      "value": 1229,
+      "description": "A rare find from the Animals realm.",
+      "image": "animals/mysterious_pie.png",
+      "category": "Animals",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 830
+    },
+    {
+      "name": "Eternal Crown",
+      "id": "item_0018",
+      "rarity": "Common",
+      "value": 44,
+      "description": "Legends say this animals item can change destiny.",
+      "image": "animals/eternal_crown.png",
+      "category": "Animals",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 22
+    },
+    {
+      "name": "Cosmic Fire",
+      "id": "item_0019",
+      "rarity": "Common",
+      "value": 10,
+      "description": "Legends say this animals item can change destiny.",
+      "image": "animals/cosmic_fire.png",
+      "category": "Animals",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 6
+    },
+    {
+      "name": "Eternal Coin",
+      "id": "item_0020",
+      "rarity": "Common",
+      "value": 3,
+      "description": "This Eternal Coin is highly sought after by collectors.",
+      "image": "animals/eternal_coin.png",
+      "category": "Animals",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 1
+    },
+    {
+      "name": "Volcano Moon",
+      "id": "item_0021",
+      "rarity": "Uncommon",
+      "value": 56,
+      "description": "A uncommon animals item with mysterious powers.",
+      "image": "animals/volcano_moon.png",
+      "category": "Animals",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 36
+    },
+    {
+      "name": "Time Feather",
+      "id": "item_0022",
+      "rarity": "Common",
+      "value": 40,
+      "description": "A common treasure from beyond the stars.",
+      "image": "animals/time_feather.png",
+      "category": "Animals",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 31
+    },
+    {
+      "name": "Free Rubber Duck",
+      "id": "item_0023",
+      "rarity": "Rare",
+      "value": 243,
+      "description": "The Free Rubber Duck glows with rare energy.",
+      "image": "animals/free_rubber_duck.png",
+      "category": "Animals",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 173
+    },
+    {
+      "name": "Galaxy Scale",
+      "id": "item_0024",
+      "rarity": "Rare",
+      "value": 409,
+      "description": "The Galaxy Scale glows with rare energy.",
+      "image": "fantasy/galaxy_scale.png",
+      "category": "Fantasy",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 273
+    },
+    {
+      "name": "Invisible Wing",
+      "id": "item_0025",
+      "rarity": "Epic",
+      "value": 520,
+      "description": "Legends say this fantasy item can change destiny.",
+      "image": "fantasy/invisible_wing.png",
+      "category": "Fantasy",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 354
+    },
+    {
+      "name": "Light Foot",
+      "id": "item_0026",
+      "rarity": "Common",
+      "value": 14,
+      "description": "A common fantasy item with mysterious powers.",
+      "image": "fantasy/light_foot.png",
+      "category": "Fantasy",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 9
+    },
+    {
+      "name": "Flying Potato",
+      "id": "item_0027",
+      "rarity": "Common",
+      "value": 25,
+      "description": "A common fantasy item with mysterious powers.",
+      "image": "fantasy/flying_potato.png",
+      "category": "Fantasy",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 16
+    },
+    {
+      "name": "Infinite Seed",
+      "id": "item_0028",
+      "rarity": "Common",
+      "value": 24,
+      "description": "A common fantasy item with mysterious powers.",
+      "image": "fantasy/infinite_seed.png",
+      "category": "Fantasy",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 13
+    },
+    {
+      "name": "Digital Coin",
+      "id": "item_0029",
+      "rarity": "Legendary",
+      "value": 9572,
+      "description": "Ancient texts mention this fantasy artifact.",
+      "image": "fantasy/digital_coin.png",
+      "category": "Fantasy",
+      "box": [
+        "legendary",
+        "myth",
+        "fantasy",
+        "cosmic",
+        "robot"
+      ],
+      "sell_price": 6772
+    },
+    {
+      "name": "Orderly Mushroom",
+      "id": "item_0030",
+      "rarity": "Uncommon",
+      "value": 150,
+      "description": "A uncommon fantasy item with mysterious powers.",
+      "image": "fantasy/orderly_mushroom.png",
+      "category": "Fantasy",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 105
+    },
+    {
+      "name": "Invisible Amulet",
+      "id": "item_0031",
+      "rarity": "Common",
+      "value": 4,
+      "description": "Legends say this fantasy item can change destiny.",
+      "image": "fantasy/invisible_amulet.png",
+      "category": "Fantasy",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 2
+    },
+    {
+      "name": "Dark Scale",
+      "id": "item_0032",
+      "rarity": "Uncommon",
+      "value": 140,
+      "description": "Ancient texts mention this fantasy artifact.",
+      "image": "fantasy/dark_scale.png",
+      "category": "Fantasy",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 88
+    },
+    {
+      "name": "Cosmic Berry",
+      "id": "item_0033",
+      "rarity": "Mythic",
+      "value": 35521,
+      "description": "Ancient texts mention this fantasy artifact.",
+      "image": "fantasy/cosmic_berry.png",
+      "category": "Fantasy",
+      "box": [
+        "myth",
+        "cosmic",
+        "secret"
+      ],
+      "sell_price": 20384
+    },
+    {
+      "name": "Mystic Soup",
+      "id": "item_0034",
+      "rarity": "Uncommon",
+      "value": 146,
+      "description": "Ancient texts mention this fantasy artifact.",
+      "image": "fantasy/mystic_soup.png",
+      "category": "Fantasy",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 92
+    },
+    {
+      "name": "Cosmic Mushroom",
+      "id": "item_0035",
+      "rarity": "Common",
+      "value": 25,
+      "description": "Ancient texts mention this fantasy artifact.",
+      "image": "fantasy/cosmic_mushroom.png",
+      "category": "Fantasy",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 16
+    },
+    {
+      "name": "Galaxy Vegetable",
+      "id": "item_0036",
+      "rarity": "Uncommon",
+      "value": 101,
+      "description": "Only the worthy can wield this Galaxy Vegetable.",
+      "image": "fantasy/galaxy_vegetable.png",
+      "category": "Fantasy",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 58
+    },
+    {
+      "name": "Ghost Pizza",
+      "id": "item_0037",
+      "rarity": "Rare",
+      "value": 474,
+      "description": "Ancient texts mention this fantasy artifact.",
+      "image": "fantasy/ghost_pizza.png",
+      "category": "Fantasy",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 289
+    },
+    {
+      "name": "Legendary Cake",
+      "id": "item_0038",
+      "rarity": "Epic",
+      "value": 1935,
+      "description": "This Legendary Cake is highly sought after by collectors.",
+      "image": "fantasy/legendary_cake.png",
+      "category": "Fantasy",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 1418
+    },
+    {
+      "name": "Mystic Heart",
+      "id": "item_0039",
+      "rarity": "Rare",
+      "value": 250,
+      "description": "Legends say this magic item can change destiny.",
+      "image": "magic/mystic_heart.png",
+      "category": "Magic",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 159
+    },
+    {
+      "name": "Enchanted Amulet",
+      "id": "item_0040",
+      "rarity": "Common",
+      "value": 5,
+      "description": "This Enchanted Amulet is highly sought after by collectors.",
+      "image": "magic/enchanted_amulet.png",
+      "category": "Magic",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 3
+    },
+    {
+      "name": "Moon Frog",
+      "id": "item_0041",
+      "rarity": "Common",
+      "value": 24,
+      "description": "Only the worthy can wield this Moon Frog.",
+      "image": "magic/moon_frog.png",
+      "category": "Magic",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 16
+    },
+    {
+      "name": "Cyber Coffee",
+      "id": "item_0042",
+      "rarity": "Rare",
+      "value": 151,
+      "description": "A rare find from the Magic realm.",
+      "image": "magic/cyber_coffee.png",
+      "category": "Magic",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 85
+    },
+    {
+      "name": "Balanced Chocolate",
+      "id": "item_0043",
+      "rarity": "Common",
+      "value": 10,
+      "description": "A common magic item with mysterious powers.",
+      "image": "magic/balanced_chocolate.png",
+      "category": "Magic",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 7
+    },
+    {
+      "name": "Legendary Sandwich",
+      "id": "item_0044",
+      "rarity": "Common",
+      "value": 25,
+      "description": "Ancient texts mention this magic artifact.",
+      "image": "magic/legendary_sandwich.png",
+      "category": "Magic",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 19
+    },
+    {
+      "name": "Infinite Ice Cream",
+      "id": "item_0045",
+      "rarity": "Legendary",
+      "value": 2355,
+      "description": "A rare find from the Magic realm.",
+      "image": "magic/infinite_ice_cream.png",
+      "category": "Magic",
+      "box": [
+        "legendary",
+        "myth",
+        "fantasy",
+        "cosmic",
+        "robot"
+      ],
+      "sell_price": 1783
+    },
+    {
+      "name": "Neon Wrap",
+      "id": "item_0046",
+      "rarity": "Common",
+      "value": 35,
+      "description": "The Neon Wrap glows with common energy.",
+      "image": "magic/neon_wrap.png",
+      "category": "Magic",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 21
+    },
+    {
+      "name": "Invisible Drink",
+      "id": "item_0047",
+      "rarity": "Common",
+      "value": 3,
+      "description": "Ancient texts mention this magic artifact.",
+      "image": "magic/invisible_drink.png",
+      "category": "Magic",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 2
+    },
+    {
+      "name": "Mysterious Cat",
+      "id": "item_0048",
+      "rarity": "Rare",
+      "value": 367,
+      "description": "This Mysterious Cat is highly sought after by collectors.",
+      "image": "magic/mysterious_cat.png",
+      "category": "Magic",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 232
+    },
+    {
+      "name": "Haunted Pizza",
+      "id": "item_0049",
+      "rarity": "Common",
+      "value": 45,
+      "description": "A rare find from the Magic realm.",
+      "image": "magic/haunted_pizza.png",
+      "category": "Magic",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 35
+    },
+    {
+      "name": "Mystic Salad",
+      "id": "item_0050",
+      "rarity": "Common",
+      "value": 12,
+      "description": "Only the worthy can wield this Mystic Salad.",
+      "image": "magic/mystic_salad.png",
+      "category": "Magic",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 6
+    },
+    {
+      "name": "Divine Noodles",
+      "id": "item_0051",
+      "rarity": "Mythic",
+      "value": 20506,
+      "description": "This Divine Noodles is highly sought after by collectors.",
+      "image": "magic/divine_noodles.png",
+      "category": "Magic",
+      "box": [
+        "myth",
+        "cosmic",
+        "secret"
+      ],
+      "sell_price": 13449
+    },
+    {
+      "name": "Mild Leaf",
+      "id": "item_0052",
+      "rarity": "Common",
+      "value": 44,
+      "description": "This Mild Leaf is highly sought after by collectors.",
+      "image": "space/mild_leaf.png",
+      "category": "Space",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 33
+    },
+    {
+      "name": "Quantum Keyboard",
+      "id": "item_0053",
+      "rarity": "Common",
+      "value": 2,
+      "description": "A rare find from the Space realm.",
+      "image": "space/quantum_keyboard.png",
+      "category": "Space",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 1
+    },
+    {
+      "name": "Ghost Keyboard",
+      "id": "item_0054",
+      "rarity": "Rare",
+      "value": 365,
+      "description": "A rare find from the Space realm.",
+      "image": "space/ghost_keyboard.png",
+      "category": "Space",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 274
+    },
+    {
+      "name": "Blessed Keyboard",
+      "id": "item_0055",
+      "rarity": "Common",
+      "value": 40,
+      "description": "Only the worthy can wield this Blessed Keyboard.",
+      "image": "space/blessed_keyboard.png",
+      "category": "Space",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 26
+    },
+    {
+      "name": "Fierce Ice",
+      "id": "item_0056",
+      "rarity": "Uncommon",
+      "value": 61,
+      "description": "Ancient texts mention this space artifact.",
+      "image": "space/fierce_ice.png",
+      "category": "Space",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 40
+    },
+    {
+      "name": "Invisible Salad",
+      "id": "item_0057",
+      "rarity": "Common",
+      "value": 16,
+      "description": "A rare find from the Space realm.",
+      "image": "space/invisible_salad.png",
+      "category": "Space",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 10
+    },
+    {
+      "name": "Holy Wing",
+      "id": "item_0058",
+      "rarity": "Common",
+      "value": 31,
+      "description": "This Holy Wing is highly sought after by collectors.",
+      "image": "space/holy_wing.png",
+      "category": "Space",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 20
+    },
+    {
+      "name": "Mini Tart",
+      "id": "item_0059",
+      "rarity": "Common",
+      "value": 43,
+      "description": "A rare find from the Space realm.",
+      "image": "space/mini_tart.png",
+      "category": "Space",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 32
+    },
+    {
+      "name": "Golden Fire",
+      "id": "item_0060",
+      "rarity": "Rare",
+      "value": 475,
+      "description": "This Golden Fire is highly sought after by collectors.",
+      "image": "technology/golden_fire.png",
+      "category": "Technology",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 336
+    },
+    {
+      "name": "Tame Wrap",
+      "id": "item_0061",
+      "rarity": "Rare",
+      "value": 445,
+      "description": "The Tame Wrap glows with rare energy.",
+      "image": "technology/tame_wrap.png",
+      "category": "Technology",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 350
+    },
+    {
+      "name": "Robot Soul",
+      "id": "item_0062",
+      "rarity": "Common",
+      "value": 15,
+      "description": "This Robot Soul is highly sought after by collectors.",
+      "image": "technology/robot_soul.png",
+      "category": "Technology",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 10
+    },
+    {
+      "name": "Celestial Crown",
+      "id": "item_0063",
+      "rarity": "Epic",
+      "value": 1392,
+      "description": "Only the worthy can wield this Celestial Crown.",
+      "image": "technology/celestial_crown.png",
+      "category": "Technology",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 1107
+    },
+    {
+      "name": "Mechanical Fruit",
+      "id": "item_0064",
+      "rarity": "Uncommon",
+      "value": 131,
+      "description": "Only the worthy can wield this Mechanical Fruit.",
+      "image": "technology/mechanical_fruit.png",
+      "category": "Technology",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 96
+    },
+    {
+      "name": "Shadow Rice",
+      "id": "item_0065",
+      "rarity": "Common",
+      "value": 1,
+      "description": "A rare find from the Technology realm.",
+      "image": "technology/shadow_rice.png",
+      "category": "Technology",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 0
+    },
+    {
+      "name": "Flying Chest",
+      "id": "item_0066",
+      "rarity": "Mythic",
+      "value": 19312,
+      "description": "Only the worthy can wield this Flying Chest.",
+      "image": "technology/flying_chest.png",
+      "category": "Technology",
+      "box": [
+        "myth",
+        "cosmic",
+        "secret"
+      ],
+      "sell_price": 12284
+    },
+    {
+      "name": "Shadow Lantern",
+      "id": "item_0067",
+      "rarity": "Uncommon",
+      "value": 148,
+      "description": "Only the worthy can wield this Shadow Lantern.",
+      "image": "technology/shadow_lantern.png",
+      "category": "Technology",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 110
+    },
+    {
+      "name": "Free Dumpling",
+      "id": "item_0068",
+      "rarity": "Common",
+      "value": 49,
+      "description": "Only the worthy can wield this Free Dumpling.",
+      "image": "technology/free_dumpling.png",
+      "category": "Technology",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 29
+    },
+    {
+      "name": "Cosmic Grain",
+      "id": "item_0069",
+      "rarity": "Common",
+      "value": 30,
+      "description": "A common treasure from beyond the stars.",
+      "image": "technology/cosmic_grain.png",
+      "category": "Technology",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 21
+    },
+    {
+      "name": "Mini Machine",
+      "id": "item_0070",
+      "rarity": "Uncommon",
+      "value": 95,
+      "description": "The Mini Machine glows with uncommon energy.",
+      "image": "technology/mini_machine.png",
+      "category": "Technology",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 72
+    },
+    {
+      "name": "Cursed Donut",
+      "id": "item_0071",
+      "rarity": "Uncommon",
+      "value": 100,
+      "description": "This Cursed Donut is highly sought after by collectors.",
+      "image": "technology/cursed_donut.png",
+      "category": "Technology",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 74
+    },
+    {
+      "name": "Moon Pasta",
+      "id": "item_0072",
+      "rarity": "Common",
+      "value": 38,
+      "description": "A common treasure from beyond the stars.",
+      "image": "technology/moon_pasta.png",
+      "category": "Technology",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 30
+    },
+    {
+      "name": "Alien Banana",
+      "id": "item_0073",
+      "rarity": "Uncommon",
+      "value": 56,
+      "description": "A rare find from the Technology realm.",
+      "image": "technology/alien_banana.png",
+      "category": "Technology",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 30
+    },
+    {
+      "name": "Unholy Dumpling",
+      "id": "item_0074",
+      "rarity": "Rare",
+      "value": 381,
+      "description": "A rare treasure from beyond the stars.",
+      "image": "technology/unholy_dumpling.png",
+      "category": "Technology",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 218
+    },
+    {
+      "name": "Invisible Chest",
+      "id": "item_0075",
+      "rarity": "Rare",
+      "value": 286,
+      "description": "A rare weapons item with mysterious powers.",
+      "image": "weapons/invisible_chest.png",
+      "category": "Weapons",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 199
+    },
+    {
+      "name": "Shadow Bread",
+      "id": "item_0076",
+      "rarity": "Common",
+      "value": 26,
+      "description": "The Shadow Bread glows with common energy.",
+      "image": "weapons/shadow_bread.png",
+      "category": "Weapons",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 13
+    },
+    {
+      "name": "Invisible Cake",
+      "id": "item_0077",
+      "rarity": "Common",
+      "value": 13,
+      "description": "Legends say this weapons item can change destiny.",
+      "image": "weapons/invisible_cake.png",
+      "category": "Weapons",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 7
+    },
+    {
+      "name": "Mystic Potion",
+      "id": "item_0078",
+      "rarity": "Epic",
+      "value": 1898,
+      "description": "A rare find from the Weapons realm.",
+      "image": "weapons/mystic_potion.png",
+      "category": "Weapons",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 1118
+    },
+    {
+      "name": "Tame Shield",
+      "id": "item_0079",
+      "rarity": "Common",
+      "value": 18,
+      "description": "The Tame Shield glows with common energy.",
+      "image": "weapons/tame_shield.png",
+      "category": "Weapons",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 13
+    },
+    {
+      "name": "Elemental Map",
+      "id": "item_0080",
+      "rarity": "Common",
+      "value": 32,
+      "description": "Only the worthy can wield this Elemental Map.",
+      "image": "weapons/elemental_map.png",
+      "category": "Weapons",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 20
+    },
+    {
+      "name": "Dark Grain",
+      "id": "item_0081",
+      "rarity": "Rare",
+      "value": 319,
+      "description": "A rare treasure from beyond the stars.",
+      "image": "weapons/dark_grain.png",
+      "category": "Weapons",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 165
+    },
+    {
+      "name": "Time Gem",
+      "id": "item_0082",
+      "rarity": "Common",
+      "value": 10,
+      "description": "Legends say this weapons item can change destiny.",
+      "image": "weapons/time_gem.png",
+      "category": "Weapons",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 5
+    },
+    {
+      "name": "Unholy Bread",
+      "id": "item_0083",
+      "rarity": "Common",
+      "value": 30,
+      "description": "A common weapons item with mysterious powers.",
+      "image": "weapons/unholy_bread.png",
+      "category": "Weapons",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 20
+    },
+    {
+      "name": "Cosmic Mushroom",
+      "id": "item_0084",
+      "rarity": "Common",
+      "value": 6,
+      "description": "Only the worthy can wield this Cosmic Mushroom.",
+      "image": "weapons/cosmic_mushroom.png",
+      "category": "Weapons",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 3
+    },
+    {
+      "name": "Golden Vegetable",
+      "id": "item_0085",
+      "rarity": "Common",
+      "value": 1,
+      "description": "Only the worthy can wield this Golden Vegetable.",
+      "image": "weapons/golden_vegetable.png",
+      "category": "Weapons",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 0
+    },
+    {
+      "name": "Celestial Dragon Egg",
+      "id": "item_0086",
+      "rarity": "Common",
+      "value": 50,
+      "description": "A rare find from the Weapons realm.",
+      "image": "weapons/celestial_dragon_egg.png",
+      "category": "Weapons",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 38
+    },
+    {
+      "name": "Galaxy Seed",
+      "id": "item_0087",
+      "rarity": "Common",
+      "value": 50,
+      "description": "The Galaxy Seed glows with common energy.",
+      "image": "weapons/galaxy_seed.png",
+      "category": "Weapons",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 33
+    },
+    {
+      "name": "Elemental Wand",
+      "id": "item_0088",
+      "rarity": "Common",
+      "value": 6,
+      "description": "A common treasure from beyond the stars.",
+      "image": "weapons/elemental_wand.png",
+      "category": "Weapons",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 4
+    },
+    {
+      "name": "Cursed Water",
+      "id": "item_0089",
+      "rarity": "Common",
+      "value": 41,
+      "description": "This Cursed Water is highly sought after by collectors.",
+      "image": "plants/cursed_water.png",
+      "category": "Plants",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 27
+    },
+    {
+      "name": "Mystic Wing",
+      "id": "item_0090",
+      "rarity": "Legendary",
+      "value": 3319,
+      "description": "Only the worthy can wield this Mystic Wing.",
+      "image": "plants/mystic_wing.png",
+      "category": "Plants",
+      "box": [
+        "legendary",
+        "myth",
+        "fantasy",
+        "cosmic",
+        "robot"
+      ],
+      "sell_price": 2035
+    },
+    {
+      "name": "Volcano Gem",
+      "id": "item_0091",
+      "rarity": "Common",
+      "value": 2,
+      "description": "Ancient texts mention this plants artifact.",
+      "image": "plants/volcano_gem.png",
+      "category": "Plants",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 1
+    },
+    {
+      "name": "Cyber Cat",
+      "id": "item_0092",
+      "rarity": "Uncommon",
+      "value": 134,
+      "description": "A uncommon treasure from beyond the stars.",
+      "image": "plants/cyber_cat.png",
+      "category": "Plants",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 88
+    },
+    {
+      "name": "Infinite Cloud",
+      "id": "item_0093",
+      "rarity": "Common",
+      "value": 46,
+      "description": "The Infinite Cloud glows with common energy.",
+      "image": "plants/infinite_cloud.png",
+      "category": "Plants",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 26
+    },
+    {
+      "name": "Magic Wind",
+      "id": "item_0094",
+      "rarity": "Epic",
+      "value": 1739,
+      "description": "This Magic Wind is highly sought after by collectors.",
+      "image": "plants/magic_wind.png",
+      "category": "Plants",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 1015
+    },
+    {
+      "name": "Ancient Fire",
+      "id": "item_0095",
+      "rarity": "Common",
+      "value": 17,
+      "description": "A rare find from the Plants realm.",
+      "image": "plants/ancient_fire.png",
+      "category": "Plants",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 10
+    },
+    {
+      "name": "Cosmic Cat",
+      "id": "item_0096",
+      "rarity": "Uncommon",
+      "value": 133,
+      "description": "A rare find from the Plants realm.",
+      "image": "plants/cosmic_cat.png",
+      "category": "Plants",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 105
+    },
+    {
+      "name": "Unholy Bread",
+      "id": "item_0097",
+      "rarity": "Common",
+      "value": 2,
+      "description": "A common treasure from beyond the stars.",
+      "image": "plants/unholy_bread.png",
+      "category": "Plants",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 1
+    },
+    {
+      "name": "Bound Cake",
+      "id": "item_0098",
+      "rarity": "Epic",
+      "value": 1552,
+      "description": "A rare find from the Plants realm.",
+      "image": "plants/bound_cake.png",
+      "category": "Plants",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 1196
+    },
+    {
+      "name": "Gentle Coffee",
+      "id": "item_0099",
+      "rarity": "Common",
+      "value": 39,
+      "description": "The Gentle Coffee glows with common energy.",
+      "image": "plants/gentle_coffee.png",
+      "category": "Plants",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 25
+    },
+    {
+      "name": "Fierce Pasta",
+      "id": "item_0100",
+      "rarity": "Uncommon",
+      "value": 68,
+      "description": "Legends say this plants item can change destiny.",
+      "image": "plants/fierce_pasta.png",
+      "category": "Plants",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 40
+    },
+    {
+      "name": "Invisible Tail",
+      "id": "item_0101",
+      "rarity": "Common",
+      "value": 26,
+      "description": "A common treasure from beyond the stars.",
+      "image": "plants/invisible_tail.png",
+      "category": "Plants",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 14
+    },
+    {
+      "name": "Haunted Frog",
+      "id": "item_0102",
+      "rarity": "Common",
+      "value": 39,
+      "description": "Only the worthy can wield this Haunted Frog.",
+      "image": "plants/haunted_frog.png",
+      "category": "Plants",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 27
+    },
+    {
+      "name": "Cosmic Salad",
+      "id": "item_0103",
+      "rarity": "Rare",
+      "value": 442,
+      "description": "A rare monsters item with mysterious powers.",
+      "image": "monsters/cosmic_salad.png",
+      "category": "Monsters",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 290
+    },
+    {
+      "name": "King Ice",
+      "id": "item_0104",
+      "rarity": "Common",
+      "value": 35,
+      "description": "Only the worthy can wield this King Ice.",
+      "image": "monsters/king_ice.png",
+      "category": "Monsters",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 24
+    },
+    {
+      "name": "Mini Drink",
+      "id": "item_0105",
+      "rarity": "Uncommon",
+      "value": 120,
+      "description": "Only the worthy can wield this Mini Drink.",
+      "image": "monsters/mini_drink.png",
+      "category": "Monsters",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 63
+    },
+    {
+      "name": "Infinite Roll",
+      "id": "item_0106",
+      "rarity": "Uncommon",
+      "value": 95,
+      "description": "A rare find from the Monsters realm.",
+      "image": "monsters/infinite_roll.png",
+      "category": "Monsters",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 75
+    },
+    {
+      "name": "Ancient Donut",
+      "id": "item_0107",
+      "rarity": "Common",
+      "value": 32,
+      "description": "A common monsters item with mysterious powers.",
+      "image": "monsters/ancient_donut.png",
+      "category": "Monsters",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 24
+    },
+    {
+      "name": "Neutral Candy",
+      "id": "item_0108",
+      "rarity": "Rare",
+      "value": 309,
+      "description": "The Neutral Candy glows with rare energy.",
+      "image": "monsters/neutral_candy.png",
+      "category": "Monsters",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 187
+    },
+    {
+      "name": "Unholy Coffee",
+      "id": "item_0109",
+      "rarity": "Uncommon",
+      "value": 110,
+      "description": "The Unholy Coffee glows with uncommon energy.",
+      "image": "monsters/unholy_coffee.png",
+      "category": "Monsters",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 84
+    },
+    {
+      "name": "Eternal Wrap",
+      "id": "item_0110",
+      "rarity": "Common",
+      "value": 48,
+      "description": "Ancient texts mention this monsters artifact.",
+      "image": "monsters/eternal_wrap.png",
+      "category": "Monsters",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 25
+    },
+    {
+      "name": "Cosmic Cloud",
+      "id": "item_0111",
+      "rarity": "Legendary",
+      "value": 2410,
+      "description": "Ancient texts mention this robots artifact.",
+      "image": "robots/cosmic_cloud.png",
+      "category": "Robots",
+      "box": [
+        "legendary",
+        "myth",
+        "fantasy",
+        "cosmic",
+        "robot"
+      ],
+      "sell_price": 1580
+    },
+    {
+      "name": "Celestial Gem",
+      "id": "item_0112",
+      "rarity": "Common",
+      "value": 23,
+      "description": "The Celestial Gem glows with common energy.",
+      "image": "robots/celestial_gem.png",
+      "category": "Robots",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 13
+    },
+    {
+      "name": "Galaxy Coin",
+      "id": "item_0113",
+      "rarity": "Common",
+      "value": 20,
+      "description": "Only the worthy can wield this Galaxy Coin.",
+      "image": "robots/galaxy_coin.png",
+      "category": "Robots",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 10
+    },
+    {
+      "name": "Rainbow Feather",
+      "id": "item_0114",
+      "rarity": "Common",
+      "value": 30,
+      "description": "Legends say this robots item can change destiny.",
+      "image": "robots/rainbow_feather.png",
+      "category": "Robots",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 21
+    },
+    {
+      "name": "Legendary Book",
+      "id": "item_0115",
+      "rarity": "Common",
+      "value": 38,
+      "description": "Ancient texts mention this robots artifact.",
+      "image": "robots/legendary_book.png",
+      "category": "Robots",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 21
+    },
+    {
+      "name": "Mechanical Frog",
+      "id": "item_0116",
+      "rarity": "Epic",
+      "value": 1388,
+      "description": "A epic robots item with mysterious powers.",
+      "image": "robots/mechanical_frog.png",
+      "category": "Robots",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 966
+    },
+    {
+      "name": "Celestial Bread",
+      "id": "item_0117",
+      "rarity": "Uncommon",
+      "value": 75,
+      "description": "Only the worthy can wield this Celestial Bread.",
+      "image": "robots/celestial_bread.png",
+      "category": "Robots",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 45
+    },
+    {
+      "name": "Galaxy Rubber Duck",
+      "id": "item_0118",
+      "rarity": "Uncommon",
+      "value": 113,
+      "description": "The Galaxy Rubber Duck glows with uncommon energy.",
+      "image": "robots/galaxy_rubber_duck.png",
+      "category": "Robots",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 56
+    },
+    {
+      "name": "Mystical Leaf",
+      "id": "item_0119",
+      "rarity": "Common",
+      "value": 12,
+      "description": "A common treasure from beyond the stars.",
+      "image": "robots/mystical_leaf.png",
+      "category": "Robots",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 6
+    },
+    {
+      "name": "Spiritual Spoon",
+      "id": "item_0120",
+      "rarity": "Common",
+      "value": 48,
+      "description": "A common robots item with mysterious powers.",
+      "image": "robots/spiritual_spoon.png",
+      "category": "Robots",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 28
+    },
+    {
+      "name": "Light Donut",
+      "id": "item_0121",
+      "rarity": "Uncommon",
+      "value": 92,
+      "description": "Legends say this robots item can change destiny.",
+      "image": "robots/light_donut.png",
+      "category": "Robots",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 52
+    },
+    {
+      "name": "Fierce Sun",
+      "id": "item_0122",
+      "rarity": "Mythic",
+      "value": 16401,
+      "description": "Ancient texts mention this robots artifact.",
+      "image": "robots/fierce_sun.png",
+      "category": "Robots",
+      "box": [
+        "myth",
+        "cosmic",
+        "secret"
+      ],
+      "sell_price": 11286
+    },
+    {
+      "name": "Alien Feather",
+      "id": "item_0123",
+      "rarity": "Uncommon",
+      "value": 57,
+      "description": "The Alien Feather glows with uncommon energy.",
+      "image": "memes/alien_feather.png",
+      "category": "Memes",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 28
+    },
+    {
+      "name": "Haunted Shell",
+      "id": "item_0124",
+      "rarity": "Common",
+      "value": 28,
+      "description": "Ancient texts mention this memes artifact.",
+      "image": "memes/haunted_shell.png",
+      "category": "Memes",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 15
+    },
+    {
+      "name": "Mechanical Nut",
+      "id": "item_0125",
+      "rarity": "Uncommon",
+      "value": 74,
+      "description": "Ancient texts mention this memes artifact.",
+      "image": "memes/mechanical_nut.png",
+      "category": "Memes",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 54
+    },
+    {
+      "name": "Enchanted Earth",
+      "id": "item_0126",
+      "rarity": "Common",
+      "value": 8,
+      "description": "Legends say this memes item can change destiny.",
+      "image": "memes/enchanted_earth.png",
+      "category": "Memes",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 5
+    },
+    {
+      "name": "Divine Wing",
+      "id": "item_0127",
+      "rarity": "Common",
+      "value": 20,
+      "description": "The Divine Wing glows with common energy.",
+      "image": "memes/divine_wing.png",
+      "category": "Memes",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 12
+    },
+    {
+      "name": "Crystal Spoon",
+      "id": "item_0128",
+      "rarity": "Rare",
+      "value": 230,
+      "description": "This Crystal Spoon is highly sought after by collectors.",
+      "image": "memes/crystal_spoon.png",
+      "category": "Memes",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 178
+    },
+    {
+      "name": "Mechanical Frog",
+      "id": "item_0129",
+      "rarity": "Common",
+      "value": 8,
+      "description": "A common treasure from beyond the stars.",
+      "image": "memes/mechanical_frog.png",
+      "category": "Memes",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 4
+    },
+    {
+      "name": "Wild Rice",
+      "id": "item_0130",
+      "rarity": "Uncommon",
+      "value": 109,
+      "description": "Only the worthy can wield this Wild Rice.",
+      "image": "memes/wild_rice.png",
+      "category": "Memes",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 66
+    },
+    {
+      "name": "Shadow Scroll",
+      "id": "item_0131",
+      "rarity": "Common",
+      "value": 40,
+      "description": "This Shadow Scroll is highly sought after by collectors.",
+      "image": "memes/shadow_scroll.png",
+      "category": "Memes",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 31
+    },
+    {
+      "name": "Legendary Wind",
+      "id": "item_0132",
+      "rarity": "Common",
+      "value": 17,
+      "description": "A common treasure from beyond the stars.",
+      "image": "memes/legendary_wind.png",
+      "category": "Memes",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 11
+    },
+    {
+      "name": "Holy Earth",
+      "id": "item_0133",
+      "rarity": "Common",
+      "value": 29,
+      "description": "The Holy Earth glows with common energy.",
+      "image": "memes/holy_earth.png",
+      "category": "Memes",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 17
+    },
+    {
+      "name": "Flying Nut",
+      "id": "item_0134",
+      "rarity": "Epic",
+      "value": 589,
+      "description": "The Flying Nut glows with epic energy.",
+      "image": "memes/flying_nut.png",
+      "category": "Memes",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 358
+    },
+    {
+      "name": "Alien Flower",
+      "id": "item_0135",
+      "rarity": "Common",
+      "value": 12,
+      "description": "A rare find from the Ancient Relics realm.",
+      "image": "ancient relics/alien_flower.png",
+      "category": "Ancient Relics",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 6
+    },
+    {
+      "name": "Dark Spirit",
+      "id": "item_0136",
+      "rarity": "Common",
+      "value": 46,
+      "description": "Legends say this ancient relics item can change destiny.",
+      "image": "ancient relics/dark_spirit.png",
+      "category": "Ancient Relics",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 23
+    },
+    {
+      "name": "Alien Pillow",
+      "id": "item_0137",
+      "rarity": "Common",
+      "value": 21,
+      "description": "A common treasure from beyond the stars.",
+      "image": "ancient relics/alien_pillow.png",
+      "category": "Ancient Relics",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 10
+    },
+    {
+      "name": "Eternal Cake",
+      "id": "item_0138",
+      "rarity": "Common",
+      "value": 16,
+      "description": "A common ancient relics item with mysterious powers.",
+      "image": "ancient relics/eternal_cake.png",
+      "category": "Ancient Relics",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 8
+    },
+    {
+      "name": "Infinite Duck",
+      "id": "item_0139",
+      "rarity": "Rare",
+      "value": 386,
+      "description": "This Infinite Duck is highly sought after by collectors.",
+      "image": "ancient relics/infinite_duck.png",
+      "category": "Ancient Relics",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 200
+    },
+    {
+      "name": "Quantum Flower",
+      "id": "item_0140",
+      "rarity": "Common",
+      "value": 43,
+      "description": "A common treasure from beyond the stars.",
+      "image": "ancient relics/quantum_flower.png",
+      "category": "Ancient Relics",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 27
+    },
+    {
+      "name": "Neon Water",
+      "id": "item_0141",
+      "rarity": "Uncommon",
+      "value": 60,
+      "description": "Legends say this ancient relics item can change destiny.",
+      "image": "ancient relics/neon_water.png",
+      "category": "Ancient Relics",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 40
+    },
+    {
+      "name": "Light Roll",
+      "id": "item_0142",
+      "rarity": "Uncommon",
+      "value": 102,
+      "description": "The Light Roll glows with uncommon energy.",
+      "image": "ancient relics/light_roll.png",
+      "category": "Ancient Relics",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 53
+    },
+    {
+      "name": "Free Machine",
+      "id": "item_0143",
+      "rarity": "Common",
+      "value": 33,
+      "description": "A common ancient relics item with mysterious powers.",
+      "image": "ancient relics/free_machine.png",
+      "category": "Ancient Relics",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 16
+    },
+    {
+      "name": "Celestial Machine",
+      "id": "item_0144",
+      "rarity": "Legendary",
+      "value": 6735,
+      "description": "Legends say this ancient relics item can change destiny.",
+      "image": "ancient relics/celestial_machine.png",
+      "category": "Ancient Relics",
+      "box": [
+        "legendary",
+        "myth",
+        "fantasy",
+        "cosmic",
+        "robot"
+      ],
+      "sell_price": 3721
+    },
+    {
+      "name": "Legendary Noodles",
+      "id": "item_0145",
+      "rarity": "Divine",
+      "value": 764081,
+      "description": "The Legendary Noodles glows with divine energy.",
+      "image": "ancient relics/legendary_noodles.png",
+      "category": "Ancient Relics",
+      "box": [
+        "cosmic",
+        "secret"
+      ],
+      "sell_price": 480993
+    },
+    {
+      "name": "Crystal Wrap",
+      "id": "item_0146",
+      "rarity": "Epic",
+      "value": 1659,
+      "description": "A epic treasure from beyond the stars.",
+      "image": "vehicles/crystal_wrap.png",
+      "category": "Vehicles",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 951
+    },
+    {
+      "name": "Galaxy Pie",
+      "id": "item_0147",
+      "rarity": "Common",
+      "value": 10,
+      "description": "Only the worthy can wield this Galaxy Pie.",
+      "image": "vehicles/galaxy_pie.png",
+      "category": "Vehicles",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 7
+    },
+    {
+      "name": "Moon Wing",
+      "id": "item_0148",
+      "rarity": "Common",
+      "value": 30,
+      "description": "A common vehicles item with mysterious powers.",
+      "image": "vehicles/moon_wing.png",
+      "category": "Vehicles",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 22
+    },
+    {
+      "name": "Invisible Fish",
+      "id": "item_0149",
+      "rarity": "Common",
+      "value": 34,
+      "description": "Only the worthy can wield this Invisible Fish.",
+      "image": "vehicles/invisible_fish.png",
+      "category": "Vehicles",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 25
+    },
+    {
+      "name": "Ancient Noodles",
+      "id": "item_0150",
+      "rarity": "Uncommon",
+      "value": 107,
+      "description": "A rare find from the Vehicles realm.",
+      "image": "vehicles/ancient_noodles.png",
+      "category": "Vehicles",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 57
+    },
+    {
+      "name": "Magic Chocolate",
+      "id": "item_0151",
+      "rarity": "Common",
+      "value": 29,
+      "description": "Legends say this vehicles item can change destiny.",
+      "image": "vehicles/magic_chocolate.png",
+      "category": "Vehicles",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 22
+    },
+    {
+      "name": "Secret Fur",
+      "id": "item_0152",
+      "rarity": "Rare",
+      "value": 500,
+      "description": "A rare treasure from beyond the stars.",
+      "image": "vehicles/secret_fur.png",
+      "category": "Vehicles",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 282
+    },
+    {
+      "name": "Ancient Spoon",
+      "id": "item_0153",
+      "rarity": "Common",
+      "value": 45,
+      "description": "The Ancient Spoon glows with common energy.",
+      "image": "vehicles/ancient_spoon.png",
+      "category": "Vehicles",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 23
+    },
+    {
+      "name": "Legendary Cloud",
+      "id": "item_0154",
+      "rarity": "Rare",
+      "value": 482,
+      "description": "The Legendary Cloud glows with rare energy.",
+      "image": "vehicles/legendary_cloud.png",
+      "category": "Vehicles",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 254
+    },
+    {
+      "name": "Divine Lantern",
+      "id": "item_0155",
+      "rarity": "Rare",
+      "value": 432,
+      "description": "The Divine Lantern glows with rare energy.",
+      "image": "vehicles/divine_lantern.png",
+      "category": "Vehicles",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 292
+    },
+    {
+      "name": "Ancient Fire",
+      "id": "item_0156",
+      "rarity": "Common",
+      "value": 24,
+      "description": "Ancient texts mention this vehicles artifact.",
+      "image": "vehicles/ancient_fire.png",
+      "category": "Vehicles",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 18
+    },
+    {
+      "name": "Fierce Pasta",
+      "id": "item_0157",
+      "rarity": "Common",
+      "value": 36,
+      "description": "A common treasure from beyond the stars.",
+      "image": "vehicles/fierce_pasta.png",
+      "category": "Vehicles",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 23
+    },
+    {
+      "name": "Mysterious Nut",
+      "id": "item_0158",
+      "rarity": "Legendary",
+      "value": 5225,
+      "description": "A rare find from the Vehicles realm.",
+      "image": "vehicles/mysterious_nut.png",
+      "category": "Vehicles",
+      "box": [
+        "legendary",
+        "myth",
+        "fantasy",
+        "cosmic",
+        "robot"
+      ],
+      "sell_price": 2854
+    },
+    {
+      "name": "Mechanical Lantern",
+      "id": "item_0159",
+      "rarity": "Common",
+      "value": 15,
+      "description": "A common treasure from beyond the stars.",
+      "image": "vehicles/mechanical_lantern.png",
+      "category": "Vehicles",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 10
+    },
+    {
+      "name": "Infinite Potato",
+      "id": "item_0160",
+      "rarity": "Common",
+      "value": 13,
+      "description": "The Infinite Potato glows with common energy.",
+      "image": "sports/infinite_potato.png",
+      "category": "Sports",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 8
+    },
+    {
+      "name": "Divine Noodle",
+      "id": "item_0161",
+      "rarity": "Common",
+      "value": 6,
+      "description": "Ancient texts mention this sports artifact.",
+      "image": "sports/divine_noodle.png",
+      "category": "Sports",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 3
+    },
+    {
+      "name": "Holy Scroll",
+      "id": "item_0162",
+      "rarity": "Rare",
+      "value": 497,
+      "description": "Legends say this sports item can change destiny.",
+      "image": "sports/holy_scroll.png",
+      "category": "Sports",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 304
+    },
+    {
+      "name": "Secret Chest",
+      "id": "item_0163",
+      "rarity": "Epic",
+      "value": 1822,
+      "description": "A rare find from the Sports realm.",
+      "image": "sports/secret_chest.png",
+      "category": "Sports",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 1450
+    },
+    {
+      "name": "Cursed Earth",
+      "id": "item_0164",
+      "rarity": "Rare",
+      "value": 495,
+      "description": "A rare find from the Sports realm.",
+      "image": "sports/cursed_earth.png",
+      "category": "Sports",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 287
+    },
+    {
+      "name": "Celestial Crown",
+      "id": "item_0165",
+      "rarity": "Common",
+      "value": 20,
+      "description": "A common treasure from beyond the stars.",
+      "image": "sports/celestial_crown.png",
+      "category": "Sports",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 13
+    },
+    {
+      "name": "Alien Crown",
+      "id": "item_0166",
+      "rarity": "Common",
+      "value": 28,
+      "description": "A rare find from the Sports realm.",
+      "image": "sports/alien_crown.png",
+      "category": "Sports",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 14
+    },
+    {
+      "name": "Tame Tree",
+      "id": "item_0167",
+      "rarity": "Uncommon",
+      "value": 96,
+      "description": "Ancient texts mention this sports artifact.",
+      "image": "sports/tame_tree.png",
+      "category": "Sports",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 55
+    },
+    {
+      "name": "Robot Machine",
+      "id": "item_0168",
+      "rarity": "Mythic",
+      "value": 28781,
+      "description": "A mythic treasure from beyond the stars.",
+      "image": "sports/robot_machine.png",
+      "category": "Sports",
+      "box": [
+        "myth",
+        "cosmic",
+        "secret"
+      ],
+      "sell_price": 15871
+    },
+    {
+      "name": "Cursed Ice",
+      "id": "item_0169",
+      "rarity": "Common",
+      "value": 31,
+      "description": "A rare find from the Sports realm.",
+      "image": "sports/cursed_ice.png",
+      "category": "Sports",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 17
+    },
+    {
+      "name": "Intense Donut",
+      "id": "item_0170",
+      "rarity": "Common",
+      "value": 44,
+      "description": "This Intense Donut is highly sought after by collectors.",
+      "image": "sports/intense_donut.png",
+      "category": "Sports",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 33
+    },
+    {
+      "name": "Spiritual Cloud",
+      "id": "item_0171",
+      "rarity": "Legendary",
+      "value": 9760,
+      "description": "The Spiritual Cloud glows with legendary energy.",
+      "image": "music/spiritual_cloud.png",
+      "category": "Music",
+      "box": [
+        "legendary",
+        "myth",
+        "fantasy",
+        "cosmic",
+        "robot"
+      ],
+      "sell_price": 5111
+    },
+    {
+      "name": "Shadow Noodles",
+      "id": "item_0172",
+      "rarity": "Common",
+      "value": 12,
+      "description": "Only the worthy can wield this Shadow Noodles.",
+      "image": "music/shadow_noodles.png",
+      "category": "Music",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 7
+    },
+    {
+      "name": "Rainbow Bread",
+      "id": "item_0173",
+      "rarity": "Common",
+      "value": 4,
+      "description": "Ancient texts mention this music artifact.",
+      "image": "music/rainbow_bread.png",
+      "category": "Music",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 2
+    },
+    {
+      "name": "Quantum Crown",
+      "id": "item_0174",
+      "rarity": "Epic",
+      "value": 1477,
+      "description": "Only the worthy can wield this Quantum Crown.",
+      "image": "music/quantum_crown.png",
+      "category": "Music",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 830
+    },
+    {
+      "name": "Secret Bread",
+      "id": "item_0175",
+      "rarity": "Common",
+      "value": 37,
+      "description": "The Secret Bread glows with common energy.",
+      "image": "music/secret_bread.png",
+      "category": "Music",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 22
+    },
+    {
+      "name": "Quantum Rubber Duck",
+      "id": "item_0176",
+      "rarity": "Common",
+      "value": 27,
+      "description": "Legends say this music item can change destiny.",
+      "image": "music/quantum_rubber_duck.png",
+      "category": "Music",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 15
+    },
+    {
+      "name": "Eternal Lightning",
+      "id": "item_0177",
+      "rarity": "Legendary",
+      "value": 3316,
+      "description": "A legendary music item with mysterious powers.",
+      "image": "music/eternal_lightning.png",
+      "category": "Music",
+      "box": [
+        "legendary",
+        "myth",
+        "fantasy",
+        "cosmic",
+        "robot"
+      ],
+      "sell_price": 1797
+    },
+    {
+      "name": "Time Noodles",
+      "id": "item_0178",
+      "rarity": "Uncommon",
+      "value": 79,
+      "description": "A uncommon music item with mysterious powers.",
+      "image": "music/time_noodles.png",
+      "category": "Music",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 53
+    },
+    {
+      "name": "Ghost Sun",
+      "id": "item_0179",
+      "rarity": "Common",
+      "value": 35,
+      "description": "Ancient texts mention this music artifact.",
+      "image": "music/ghost_sun.png",
+      "category": "Music",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 26
+    },
+    {
+      "name": "Time Noodles",
+      "id": "item_0180",
+      "rarity": "Common",
+      "value": 41,
+      "description": "A common treasure from beyond the stars.",
+      "image": "music/time_noodles.png",
+      "category": "Music",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 32
+    },
+    {
+      "name": "Crystal Feather",
+      "id": "item_0181",
+      "rarity": "Rare",
+      "value": 179,
+      "description": "This Crystal Feather is highly sought after by collectors.",
+      "image": "music/crystal_feather.png",
+      "category": "Music",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 133
+    },
+    {
+      "name": "Legendary Spirit",
+      "id": "item_0182",
+      "rarity": "Uncommon",
+      "value": 101,
+      "description": "This Legendary Spirit is highly sought after by collectors.",
+      "image": "music/legendary_spirit.png",
+      "category": "Music",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 80
+    },
+    {
+      "name": "Flying Earth",
+      "id": "item_0183",
+      "rarity": "Common",
+      "value": 23,
+      "description": "Only the worthy can wield this Flying Earth.",
+      "image": "music/flying_earth.png",
+      "category": "Music",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 13
+    },
+    {
+      "name": "Free Burger",
+      "id": "item_0184",
+      "rarity": "Rare",
+      "value": 221,
+      "description": "This Free Burger is highly sought after by collectors.",
+      "image": "music/free_burger.png",
+      "category": "Music",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 130
+    },
+    {
+      "name": "Organic Lantern",
+      "id": "item_0185",
+      "rarity": "Mythic",
+      "value": 24737,
+      "description": "A mythic treasure from beyond the stars.",
+      "image": "internet/organic_lantern.png",
+      "category": "Internet",
+      "box": [
+        "myth",
+        "cosmic",
+        "secret"
+      ],
+      "sell_price": 16978
+    },
+    {
+      "name": "Cyber Roll",
+      "id": "item_0186",
+      "rarity": "Rare",
+      "value": 498,
+      "description": "This Cyber Roll is highly sought after by collectors.",
+      "image": "internet/cyber_roll.png",
+      "category": "Internet",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 355
+    },
+    {
+      "name": "Neutral Soup",
+      "id": "item_0187",
+      "rarity": "Common",
+      "value": 26,
+      "description": "Only the worthy can wield this Neutral Soup.",
+      "image": "internet/neutral_soup.png",
+      "category": "Internet",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 14
+    },
+    {
+      "name": "Balanced Horn",
+      "id": "item_0188",
+      "rarity": "Common",
+      "value": 3,
+      "description": "This Balanced Horn is highly sought after by collectors.",
+      "image": "internet/balanced_horn.png",
+      "category": "Internet",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 1
+    },
+    {
+      "name": "Mild Shell",
+      "id": "item_0189",
+      "rarity": "Uncommon",
+      "value": 64,
+      "description": "A uncommon treasure from beyond the stars.",
+      "image": "internet/mild_shell.png",
+      "category": "Internet",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 50
+    },
+    {
+      "name": "Holy Leaf",
+      "id": "item_0190",
+      "rarity": "Uncommon",
+      "value": 108,
+      "description": "The Holy Leaf glows with uncommon energy.",
+      "image": "internet/holy_leaf.png",
+      "category": "Internet",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 69
+    },
+    {
+      "name": "Cursed Spoon",
+      "id": "item_0191",
+      "rarity": "Legendary",
+      "value": 3379,
+      "description": "The Cursed Spoon glows with legendary energy.",
+      "image": "internet/cursed_spoon.png",
+      "category": "Internet",
+      "box": [
+        "legendary",
+        "myth",
+        "fantasy",
+        "cosmic",
+        "robot"
+      ],
+      "sell_price": 1834
+    },
+    {
+      "name": "Cosmic Dumpling",
+      "id": "item_0192",
+      "rarity": "Epic",
+      "value": 1930,
+      "description": "Legends say this internet item can change destiny.",
+      "image": "internet/cosmic_dumpling.png",
+      "category": "Internet",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 1044
+    },
+    {
+      "name": "Quantum Lightning",
+      "id": "item_0193",
+      "rarity": "Common",
+      "value": 26,
+      "description": "Legends say this internet item can change destiny.",
+      "image": "internet/quantum_lightning.png",
+      "category": "Internet",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 16
+    },
+    {
+      "name": "Cyber Hand",
+      "id": "item_0194",
+      "rarity": "Rare",
+      "value": 438,
+      "description": "A rare find from the Nature realm.",
+      "image": "nature/cyber_hand.png",
+      "category": "Nature",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 331
+    },
+    {
+      "name": "Celestial Pudding",
+      "id": "item_0195",
+      "rarity": "Common",
+      "value": 34,
+      "description": "Ancient texts mention this nature artifact.",
+      "image": "nature/celestial_pudding.png",
+      "category": "Nature",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 23
+    },
+    {
+      "name": "Neon Water",
+      "id": "item_0196",
+      "rarity": "Uncommon",
+      "value": 115,
+      "description": "Only the worthy can wield this Neon Water.",
+      "image": "nature/neon_water.png",
+      "category": "Nature",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 73
+    },
+    {
+      "name": "King Rubber Duck",
+      "id": "item_0197",
+      "rarity": "Common",
+      "value": 38,
+      "description": "A rare find from the Nature realm.",
+      "image": "nature/king_rubber_duck.png",
+      "category": "Nature",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 28
+    },
+    {
+      "name": "Secret Shield",
+      "id": "item_0198",
+      "rarity": "Uncommon",
+      "value": 82,
+      "description": "Ancient texts mention this nature artifact.",
+      "image": "nature/secret_shield.png",
+      "category": "Nature",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 61
+    },
+    {
+      "name": "Spiritual Chest",
+      "id": "item_0199",
+      "rarity": "Common",
+      "value": 45,
+      "description": "This Spiritual Chest is highly sought after by collectors.",
+      "image": "nature/spiritual_chest.png",
+      "category": "Nature",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 31
+    },
+    {
+      "name": "Eternal Roll",
+      "id": "item_0200",
+      "rarity": "Common",
+      "value": 18,
+      "description": "This Eternal Roll is highly sought after by collectors.",
+      "image": "nature/eternal_roll.png",
+      "category": "Nature",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 13
+    },
+    {
+      "name": "Intense Frog",
+      "id": "item_0201",
+      "rarity": "Common",
+      "value": 39,
+      "description": "A common nature item with mysterious powers.",
+      "image": "nature/intense_frog.png",
+      "category": "Nature",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 26
+    },
+    {
+      "name": "Dark Eye",
+      "id": "item_0202",
+      "rarity": "Epic",
+      "value": 1452,
+      "description": "This Dark Eye is highly sought after by collectors.",
+      "image": "nature/dark_eye.png",
+      "category": "Nature",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 938
+    },
+    {
+      "name": "Eternal Keyboard",
+      "id": "item_0203",
+      "rarity": "Common",
+      "value": 22,
+      "description": "This Eternal Keyboard is highly sought after by collectors.",
+      "image": "nature/eternal_keyboard.png",
+      "category": "Nature",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 16
+    },
+    {
+      "name": "Cursed Dumpling",
+      "id": "item_0204",
+      "rarity": "Uncommon",
+      "value": 110,
+      "description": "Ancient texts mention this nature artifact.",
+      "image": "nature/cursed_dumpling.png",
+      "category": "Nature",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 83
+    },
+    {
+      "name": "Infinite Black Hole",
+      "id": "item_0205",
+      "rarity": "Uncommon",
+      "value": 129,
+      "description": "This Infinite Black Hole is highly sought after by collectors.",
+      "image": "nature/infinite_black_hole.png",
+      "category": "Nature",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 95
+    },
+    {
+      "name": "Calm Ice Cream",
+      "id": "item_0206",
+      "rarity": "Common",
+      "value": 12,
+      "description": "A rare find from the Pets realm.",
+      "image": "pets/calm_ice_cream.png",
+      "category": "Pets",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 7
+    },
+    {
+      "name": "Mystic Cake",
+      "id": "item_0207",
+      "rarity": "Epic",
+      "value": 1422,
+      "description": "This Mystic Cake is highly sought after by collectors.",
+      "image": "pets/mystic_cake.png",
+      "category": "Pets",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 794
+    },
+    {
+      "name": "Secret Salad",
+      "id": "item_0208",
+      "rarity": "Common",
+      "value": 21,
+      "description": "Ancient texts mention this pets artifact.",
+      "image": "pets/secret_salad.png",
+      "category": "Pets",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 16
+    },
+    {
+      "name": "Mini Pizza",
+      "id": "item_0209",
+      "rarity": "Epic",
+      "value": 1836,
+      "description": "A epic pets item with mysterious powers.",
+      "image": "pets/mini_pizza.png",
+      "category": "Pets",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 1167
+    },
+    {
+      "name": "Neutral Potion",
+      "id": "item_0210",
+      "rarity": "Epic",
+      "value": 1477,
+      "description": "Ancient texts mention this pets artifact.",
+      "image": "pets/neutral_potion.png",
+      "category": "Pets",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 1111
+    },
+    {
+      "name": "Alien Book",
+      "id": "item_0211",
+      "rarity": "Common",
+      "value": 26,
+      "description": "The Alien Book glows with common energy.",
+      "image": "pets/alien_book.png",
+      "category": "Pets",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 14
+    },
+    {
+      "name": "Cyber Spirit",
+      "id": "item_0212",
+      "rarity": "Common",
+      "value": 12,
+      "description": "Ancient texts mention this pets artifact.",
+      "image": "pets/cyber_spirit.png",
+      "category": "Pets",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 6
+    },
+    {
+      "name": "Rainbow Drink",
+      "id": "item_0213",
+      "rarity": "Epic",
+      "value": 561,
+      "description": "A rare find from the Pets realm.",
+      "image": "pets/rainbow_drink.png",
+      "category": "Pets",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 354
+    },
+    {
+      "name": "Secret Crystal",
+      "id": "item_0214",
+      "rarity": "Rare",
+      "value": 468,
+      "description": "Ancient texts mention this pets artifact.",
+      "image": "pets/secret_crystal.png",
+      "category": "Pets",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 312
+    },
+    {
+      "name": "Rainbow Soul",
+      "id": "item_0215",
+      "rarity": "Common",
+      "value": 9,
+      "description": "Ancient texts mention this pets artifact.",
+      "image": "pets/rainbow_soul.png",
+      "category": "Pets",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 6
+    },
+    {
+      "name": "Ancient Sandwich",
+      "id": "item_0216",
+      "rarity": "Common",
+      "value": 17,
+      "description": "This Ancient Sandwich is highly sought after by collectors.",
+      "image": "pets/ancient_sandwich.png",
+      "category": "Pets",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 11
+    },
+    {
+      "name": "Flying Donut",
+      "id": "item_0217",
+      "rarity": "Epic",
+      "value": 1842,
+      "description": "A epic treasure from beyond the stars.",
+      "image": "pets/flying_donut.png",
+      "category": "Pets",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 1137
+    },
+    {
+      "name": "Infinite Burger",
+      "id": "item_0218",
+      "rarity": "Common",
+      "value": 20,
+      "description": "The Infinite Burger glows with common energy.",
+      "image": "pets/infinite_burger.png",
+      "category": "Pets",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 11
+    },
+    {
+      "name": "Quantum Black Hole",
+      "id": "item_0219",
+      "rarity": "Common",
+      "value": 2,
+      "description": "A common treasure from beyond the stars.",
+      "image": "ocean/quantum_black_hole.png",
+      "category": "Ocean",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 1
+    },
+    {
+      "name": "Infinite Bread",
+      "id": "item_0220",
+      "rarity": "Legendary",
+      "value": 4915,
+      "description": "A legendary ocean item with mysterious powers.",
+      "image": "ocean/infinite_bread.png",
+      "category": "Ocean",
+      "box": [
+        "legendary",
+        "myth",
+        "fantasy",
+        "cosmic",
+        "robot"
+      ],
+      "sell_price": 3109
+    },
+    {
+      "name": "Blessed Frog",
+      "id": "item_0221",
+      "rarity": "Uncommon",
+      "value": 110,
+      "description": "A uncommon ocean item with mysterious powers.",
+      "image": "ocean/blessed_frog.png",
+      "category": "Ocean",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 73
+    },
+    {
+      "name": "Flying Potion",
+      "id": "item_0222",
+      "rarity": "Legendary",
+      "value": 2297,
+      "description": "The Flying Potion glows with legendary energy.",
+      "image": "ocean/flying_potion.png",
+      "category": "Ocean",
+      "box": [
+        "legendary",
+        "myth",
+        "fantasy",
+        "cosmic",
+        "robot"
+      ],
+      "sell_price": 1289
+    },
+    {
+      "name": "Neon Donut",
+      "id": "item_0223",
+      "rarity": "Epic",
+      "value": 1270,
+      "description": "Only the worthy can wield this Neon Donut.",
+      "image": "ocean/neon_donut.png",
+      "category": "Ocean",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 668
+    },
+    {
+      "name": "Crystal Sandwich",
+      "id": "item_0224",
+      "rarity": "Common",
+      "value": 17,
+      "description": "Ancient texts mention this ocean artifact.",
+      "image": "ocean/crystal_sandwich.png",
+      "category": "Ocean",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 13
+    },
+    {
+      "name": "Alien Eye",
+      "id": "item_0225",
+      "rarity": "Legendary",
+      "value": 5145,
+      "description": "Legends say this ocean item can change destiny.",
+      "image": "ocean/alien_eye.png",
+      "category": "Ocean",
+      "box": [
+        "legendary",
+        "myth",
+        "fantasy",
+        "cosmic",
+        "robot"
+      ],
+      "sell_price": 2718
+    },
+    {
+      "name": "Cyber Bread",
+      "id": "item_0226",
+      "rarity": "Legendary",
+      "value": 7911,
+      "description": "A legendary ocean item with mysterious powers.",
+      "image": "ocean/cyber_bread.png",
+      "category": "Ocean",
+      "box": [
+        "legendary",
+        "myth",
+        "fantasy",
+        "cosmic",
+        "robot"
+      ],
+      "sell_price": 5650
+    },
+    {
+      "name": "Legendary Chocolate",
+      "id": "item_0227",
+      "rarity": "Legendary",
+      "value": 6335,
+      "description": "Only the worthy can wield this Legendary Chocolate.",
+      "image": "dinosaurs/legendary_chocolate.png",
+      "category": "Dinosaurs",
+      "box": [
+        "legendary",
+        "myth",
+        "fantasy",
+        "cosmic",
+        "robot"
+      ],
+      "sell_price": 5066
+    },
+    {
+      "name": "Divine Eye",
+      "id": "item_0228",
+      "rarity": "Uncommon",
+      "value": 92,
+      "description": "Ancient texts mention this dinosaurs artifact.",
+      "image": "dinosaurs/divine_eye.png",
+      "category": "Dinosaurs",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 59
+    },
+    {
+      "name": "Robot Tree",
+      "id": "item_0229",
+      "rarity": "Uncommon",
+      "value": 139,
+      "description": "A uncommon dinosaurs item with mysterious powers.",
+      "image": "dinosaurs/robot_tree.png",
+      "category": "Dinosaurs",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 91
+    },
+    {
+      "name": "Cursed Ice Cream",
+      "id": "item_0230",
+      "rarity": "Common",
+      "value": 3,
+      "description": "A common dinosaurs item with mysterious powers.",
+      "image": "dinosaurs/cursed_ice_cream.png",
+      "category": "Dinosaurs",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 1
+    },
+    {
+      "name": "Volcano Flower",
+      "id": "item_0231",
+      "rarity": "Common",
+      "value": 37,
+      "description": "Legends say this dinosaurs item can change destiny.",
+      "image": "dinosaurs/volcano_flower.png",
+      "category": "Dinosaurs",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 22
+    },
+    {
+      "name": "Moon Wind",
+      "id": "item_0232",
+      "rarity": "Epic",
+      "value": 788,
+      "description": "The Moon Wind glows with epic energy.",
+      "image": "dinosaurs/moon_wind.png",
+      "category": "Dinosaurs",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 487
+    },
+    {
+      "name": "Cosmic Amulet",
+      "id": "item_0233",
+      "rarity": "Common",
+      "value": 30,
+      "description": "This Cosmic Amulet is highly sought after by collectors.",
+      "image": "dinosaurs/cosmic_amulet.png",
+      "category": "Dinosaurs",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 18
+    },
+    {
+      "name": "King Earth",
+      "id": "item_0234",
+      "rarity": "Common",
+      "value": 4,
+      "description": "The King Earth glows with common energy.",
+      "image": "dinosaurs/king_earth.png",
+      "category": "Dinosaurs",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 2
+    },
+    {
+      "name": "Intense Bread",
+      "id": "item_0235",
+      "rarity": "Common",
+      "value": 20,
+      "description": "This Intense Bread is highly sought after by collectors.",
+      "image": "dinosaurs/intense_bread.png",
+      "category": "Dinosaurs",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 13
+    },
+    {
+      "name": "Light Amulet",
+      "id": "item_0236",
+      "rarity": "Rare",
+      "value": 230,
+      "description": "A rare find from the Dinosaurs realm.",
+      "image": "dinosaurs/light_amulet.png",
+      "category": "Dinosaurs",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 179
+    },
+    {
+      "name": "Eternal Book",
+      "id": "item_0237",
+      "rarity": "Common",
+      "value": 28,
+      "description": "Legends say this dinosaurs item can change destiny.",
+      "image": "dinosaurs/eternal_book.png",
+      "category": "Dinosaurs",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 14
+    },
+    {
+      "name": "Neon Feather",
+      "id": "item_0238",
+      "rarity": "Uncommon",
+      "value": 51,
+      "description": "The Neon Feather glows with uncommon energy.",
+      "image": "dragon/neon_feather.png",
+      "category": "Dragon",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 27
+    },
+    {
+      "name": "Eternal Grain",
+      "id": "item_0239",
+      "rarity": "Uncommon",
+      "value": 135,
+      "description": "Ancient texts mention this dragon artifact.",
+      "image": "dragon/eternal_grain.png",
+      "category": "Dragon",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 81
+    },
+    {
+      "name": "Infinite Pizza",
+      "id": "item_0240",
+      "rarity": "Ancient",
+      "value": 56028,
+      "description": "Ancient texts mention this dragon artifact.",
+      "image": "dragon/infinite_pizza.png",
+      "category": "Dragon",
+      "box": [
+        "myth",
+        "cosmic",
+        "secret"
+      ],
+      "sell_price": 29080
+    },
+    {
+      "name": "Cursed Burger",
+      "id": "item_0241",
+      "rarity": "Rare",
+      "value": 159,
+      "description": "This Cursed Burger is highly sought after by collectors.",
+      "image": "dragon/cursed_burger.png",
+      "category": "Dragon",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 94
+    },
+    {
+      "name": "Light Candy",
+      "id": "item_0242",
+      "rarity": "Common",
+      "value": 3,
+      "description": "This Light Candy is highly sought after by collectors.",
+      "image": "dragon/light_candy.png",
+      "category": "Dragon",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 1
+    },
+    {
+      "name": "Mechanical Rubber Duck",
+      "id": "item_0243",
+      "rarity": "Rare",
+      "value": 240,
+      "description": "A rare treasure from beyond the stars.",
+      "image": "dragon/mechanical_rubber_duck.png",
+      "category": "Dragon",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 155
+    },
+    {
+      "name": "Invisible Dumpling",
+      "id": "item_0244",
+      "rarity": "Common",
+      "value": 5,
+      "description": "This Invisible Dumpling is highly sought after by collectors.",
+      "image": "dragon/invisible_dumpling.png",
+      "category": "Dragon",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 3
+    },
+    {
+      "name": "Eternal Heart",
+      "id": "item_0245",
+      "rarity": "Rare",
+      "value": 229,
+      "description": "Only the worthy can wield this Eternal Heart.",
+      "image": "dragon/eternal_heart.png",
+      "category": "Dragon",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 151
+    },
+    {
+      "name": "Crystal Nut",
+      "id": "item_0246",
+      "rarity": "Uncommon",
+      "value": 130,
+      "description": "A uncommon treasure from beyond the stars.",
+      "image": "mythology/crystal_nut.png",
+      "category": "Mythology",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 102
+    },
+    {
+      "name": "Mini Spoon",
+      "id": "item_0247",
+      "rarity": "Rare",
+      "value": 195,
+      "description": "A rare mythology item with mysterious powers.",
+      "image": "mythology/mini_spoon.png",
+      "category": "Mythology",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 122
+    },
+    {
+      "name": "Cyber Vegetable",
+      "id": "item_0248",
+      "rarity": "Rare",
+      "value": 492,
+      "description": "This Cyber Vegetable is highly sought after by collectors.",
+      "image": "mythology/cyber_vegetable.png",
+      "category": "Mythology",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 315
+    },
+    {
+      "name": "Quantum Dumpling",
+      "id": "item_0249",
+      "rarity": "Common",
+      "value": 36,
+      "description": "A common treasure from beyond the stars.",
+      "image": "mythology/quantum_dumpling.png",
+      "category": "Mythology",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 19
+    },
+    {
+      "name": "Magical Map",
+      "id": "item_0250",
+      "rarity": "Uncommon",
+      "value": 118,
+      "description": "A uncommon mythology item with mysterious powers.",
+      "image": "mythology/magical_map.png",
+      "category": "Mythology",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 68
+    },
+    {
+      "name": "Wild Scroll",
+      "id": "item_0251",
+      "rarity": "Uncommon",
+      "value": 102,
+      "description": "This Wild Scroll is highly sought after by collectors.",
+      "image": "mythology/wild_scroll.png",
+      "category": "Mythology",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 51
+    },
+    {
+      "name": "Extreme Cloud",
+      "id": "item_0252",
+      "rarity": "Uncommon",
+      "value": 118,
+      "description": "Ancient texts mention this mythology artifact.",
+      "image": "mythology/extreme_cloud.png",
+      "category": "Mythology",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 90
+    },
+    {
+      "name": "Ghost Wand",
+      "id": "item_0253",
+      "rarity": "Legendary",
+      "value": 4394,
+      "description": "Only the worthy can wield this Ghost Wand.",
+      "image": "mythology/ghost_wand.png",
+      "category": "Mythology",
+      "box": [
+        "legendary",
+        "myth",
+        "fantasy",
+        "cosmic",
+        "robot"
+      ],
+      "sell_price": 2404
+    },
+    {
+      "name": "Mini Pasta",
+      "id": "item_0254",
+      "rarity": "Uncommon",
+      "value": 66,
+      "description": "Ancient texts mention this mythology artifact.",
+      "image": "mythology/mini_pasta.png",
+      "category": "Mythology",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 41
+    },
+    {
+      "name": "Elemental Duck",
+      "id": "item_0255",
+      "rarity": "Epic",
+      "value": 1640,
+      "description": "This Elemental Duck is highly sought after by collectors.",
+      "image": "mythology/elemental_duck.png",
+      "category": "Mythology",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 1141
+    },
+    {
+      "name": "Volcano Chest",
+      "id": "item_0256",
+      "rarity": "Uncommon",
+      "value": 61,
+      "description": "A rare find from the Mythology realm.",
+      "image": "mythology/volcano_chest.png",
+      "category": "Mythology",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 33
+    },
+    {
+      "name": "Mystic Horn",
+      "id": "item_0257",
+      "rarity": "Rare",
+      "value": 400,
+      "description": "A rare mythology item with mysterious powers.",
+      "image": "mythology/mystic_horn.png",
+      "category": "Mythology",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 294
+    },
+    {
+      "name": "Crystal Donut",
+      "id": "item_0258",
+      "rarity": "Rare",
+      "value": 288,
+      "description": "Ancient texts mention this mythology artifact.",
+      "image": "mythology/crystal_donut.png",
+      "category": "Mythology",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 156
+    },
+    {
+      "name": "Robot Sandwich",
+      "id": "item_0259",
+      "rarity": "Common",
+      "value": 1,
+      "description": "A rare find from the Aliens realm.",
+      "image": "aliens/robot_sandwich.png",
+      "category": "Aliens",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 0
+    },
+    {
+      "name": "Secret Rubber Duck",
+      "id": "item_0260",
+      "rarity": "Uncommon",
+      "value": 62,
+      "description": "Ancient texts mention this aliens artifact.",
+      "image": "aliens/secret_rubber_duck.png",
+      "category": "Aliens",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 49
+    },
+    {
+      "name": "Gentle Sword",
+      "id": "item_0261",
+      "rarity": "Uncommon",
+      "value": 138,
+      "description": "A rare find from the Aliens realm.",
+      "image": "aliens/gentle_sword.png",
+      "category": "Aliens",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 106
+    },
+    {
+      "name": "Cyber Noodle",
+      "id": "item_0262",
+      "rarity": "Common",
+      "value": 2,
+      "description": "Legends say this aliens item can change destiny.",
+      "image": "aliens/cyber_noodle.png",
+      "category": "Aliens",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 1
+    },
+    {
+      "name": "Galaxy Sun",
+      "id": "item_0263",
+      "rarity": "Uncommon",
+      "value": 147,
+      "description": "The Galaxy Sun glows with uncommon energy.",
+      "image": "aliens/galaxy_sun.png",
+      "category": "Aliens",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 99
+    },
+    {
+      "name": "Infinite Pizza",
+      "id": "item_0264",
+      "rarity": "Common",
+      "value": 41,
+      "description": "A common aliens item with mysterious powers.",
+      "image": "aliens/infinite_pizza.png",
+      "category": "Aliens",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 27
+    },
+    {
+      "name": "Secret Sword",
+      "id": "item_0265",
+      "rarity": "Uncommon",
+      "value": 138,
+      "description": "Only the worthy can wield this Secret Sword.",
+      "image": "aliens/secret_sword.png",
+      "category": "Aliens",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 86
+    },
+    {
+      "name": "Quantum Star",
+      "id": "item_0266",
+      "rarity": "Uncommon",
+      "value": 84,
+      "description": "A rare find from the Aliens realm.",
+      "image": "aliens/quantum_star.png",
+      "category": "Aliens",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 54
+    },
+    {
+      "name": "Free Shell",
+      "id": "item_0267",
+      "rarity": "Rare",
+      "value": 161,
+      "description": "The Free Shell glows with rare energy.",
+      "image": "aliens/free_shell.png",
+      "category": "Aliens",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 110
+    },
+    {
+      "name": "Mysterious Wrap",
+      "id": "item_0268",
+      "rarity": "Uncommon",
+      "value": 83,
+      "description": "A uncommon treasure from beyond the stars.",
+      "image": "aliens/mysterious_wrap.png",
+      "category": "Aliens",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 61
+    },
+    {
+      "name": "King Tail",
+      "id": "item_0269",
+      "rarity": "Uncommon",
+      "value": 110,
+      "description": "A uncommon treasure from beyond the stars.",
+      "image": "aliens/king_tail.png",
+      "category": "Aliens",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 70
+    },
+    {
+      "name": "Moon Coffee",
+      "id": "item_0270",
+      "rarity": "Common",
+      "value": 47,
+      "description": "The Moon Coffee glows with common energy.",
+      "image": "aliens/moon_coffee.png",
+      "category": "Aliens",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 35
+    },
+    {
+      "name": "Ancient Soul",
+      "id": "item_0271",
+      "rarity": "Common",
+      "value": 4,
+      "description": "A rare find from the Aliens realm.",
+      "image": "aliens/ancient_soul.png",
+      "category": "Aliens",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 2
+    },
+    {
+      "name": "Magical Amulet",
+      "id": "item_0272",
+      "rarity": "Common",
+      "value": 25,
+      "description": "A rare find from the Aliens realm.",
+      "image": "aliens/magical_amulet.png",
+      "category": "Aliens",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 13
+    },
+    {
+      "name": "Secret Bread",
+      "id": "item_0273",
+      "rarity": "Uncommon",
+      "value": 55,
+      "description": "Legends say this aliens item can change destiny.",
+      "image": "aliens/secret_bread.png",
+      "category": "Aliens",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 27
+    },
+    {
+      "name": "Blessed Flower",
+      "id": "item_0274",
+      "rarity": "Uncommon",
+      "value": 61,
+      "description": "A uncommon treasure item with mysterious powers.",
+      "image": "treasure/blessed_flower.png",
+      "category": "Treasure",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 42
+    },
+    {
+      "name": "Organic Water",
+      "id": "item_0275",
+      "rarity": "Rare",
+      "value": 323,
+      "description": "Ancient texts mention this treasure artifact.",
+      "image": "treasure/organic_water.png",
+      "category": "Treasure",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 232
+    },
+    {
+      "name": "Calm Water",
+      "id": "item_0276",
+      "rarity": "Uncommon",
+      "value": 92,
+      "description": "A rare find from the Treasure realm.",
+      "image": "treasure/calm_water.png",
+      "category": "Treasure",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 47
+    },
+    {
+      "name": "Calm Wind",
+      "id": "item_0277",
+      "rarity": "Common",
+      "value": 28,
+      "description": "Ancient texts mention this treasure artifact.",
+      "image": "treasure/calm_wind.png",
+      "category": "Treasure",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 19
+    },
+    {
+      "name": "Invisible Bread",
+      "id": "item_0278",
+      "rarity": "Common",
+      "value": 36,
+      "description": "A rare find from the Treasure realm.",
+      "image": "treasure/invisible_bread.png",
+      "category": "Treasure",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 27
+    },
+    {
+      "name": "Legendary Banana",
+      "id": "item_0279",
+      "rarity": "Common",
+      "value": 10,
+      "description": "A rare find from the Treasure realm.",
+      "image": "treasure/legendary_banana.png",
+      "category": "Treasure",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 7
+    },
+    {
+      "name": "Celestial Rice",
+      "id": "item_0280",
+      "rarity": "Common",
+      "value": 31,
+      "description": "The Celestial Rice glows with common energy.",
+      "image": "treasure/celestial_rice.png",
+      "category": "Treasure",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 17
+    },
+    {
+      "name": "Ghost Scale",
+      "id": "item_0281",
+      "rarity": "Uncommon",
+      "value": 132,
+      "description": "The Ghost Scale glows with uncommon energy.",
+      "image": "treasure/ghost_scale.png",
+      "category": "Treasure",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 99
+    },
+    {
+      "name": "Golden Vegetable",
+      "id": "item_0282",
+      "rarity": "Rare",
+      "value": 252,
+      "description": "A rare treasure from beyond the stars.",
+      "image": "treasure/golden_vegetable.png",
+      "category": "Treasure",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 176
+    },
+    {
+      "name": "Cursed Soul",
+      "id": "item_0283",
+      "rarity": "Common",
+      "value": 34,
+      "description": "A rare find from the Treasure realm.",
+      "image": "treasure/cursed_soul.png",
+      "category": "Treasure",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 23
+    },
+    {
+      "name": "Rainbow Black Hole",
+      "id": "item_0284",
+      "rarity": "Uncommon",
+      "value": 105,
+      "description": "Ancient texts mention this treasure artifact.",
+      "image": "treasure/rainbow_black_hole.png",
+      "category": "Treasure",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 69
+    },
+    {
+      "name": "Flying Soup",
+      "id": "item_0285",
+      "rarity": "Legendary",
+      "value": 7737,
+      "description": "Only the worthy can wield this Flying Soup.",
+      "image": "treasure/flying_soup.png",
+      "category": "Treasure",
+      "box": [
+        "legendary",
+        "myth",
+        "fantasy",
+        "cosmic",
+        "robot"
+      ],
+      "sell_price": 4255
+    },
+    {
+      "name": "Galaxy Wind",
+      "id": "item_0286",
+      "rarity": "Epic",
+      "value": 1311,
+      "description": "Legends say this treasure item can change destiny.",
+      "image": "treasure/galaxy_wind.png",
+      "category": "Treasure",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 948
+    },
+    {
+      "name": "Mini Black Hole",
+      "id": "item_0287",
+      "rarity": "Common",
+      "value": 6,
+      "description": "Ancient texts mention this pirates artifact.",
+      "image": "pirates/mini_black_hole.png",
+      "category": "Pirates",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 3
+    },
+    {
+      "name": "Ghost Moon",
+      "id": "item_0288",
+      "rarity": "Common",
+      "value": 38,
+      "description": "The Ghost Moon glows with common energy.",
+      "image": "pirates/ghost_moon.png",
+      "category": "Pirates",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 21
+    },
+    {
+      "name": "Ancient Keyboard",
+      "id": "item_0289",
+      "rarity": "Uncommon",
+      "value": 135,
+      "description": "A rare find from the Pirates realm.",
+      "image": "pirates/ancient_keyboard.png",
+      "category": "Pirates",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 92
+    },
+    {
+      "name": "Rainbow Earth",
+      "id": "item_0290",
+      "rarity": "Common",
+      "value": 28,
+      "description": "This Rainbow Earth is highly sought after by collectors.",
+      "image": "pirates/rainbow_earth.png",
+      "category": "Pirates",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 16
+    },
+    {
+      "name": "Chaotic Rubber Duck",
+      "id": "item_0291",
+      "rarity": "Uncommon",
+      "value": 60,
+      "description": "The Chaotic Rubber Duck glows with uncommon energy.",
+      "image": "pirates/chaotic_rubber_duck.png",
+      "category": "Pirates",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 45
+    },
+    {
+      "name": "Organic Book",
+      "id": "item_0292",
+      "rarity": "Common",
+      "value": 13,
+      "description": "A common treasure from beyond the stars.",
+      "image": "pirates/organic_book.png",
+      "category": "Pirates",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 7
+    },
+    {
+      "name": "Crystal Fur",
+      "id": "item_0293",
+      "rarity": "Common",
+      "value": 31,
+      "description": "Only the worthy can wield this Crystal Fur.",
+      "image": "pirates/crystal_fur.png",
+      "category": "Pirates",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 20
+    },
+    {
+      "name": "Intense Eye",
+      "id": "item_0294",
+      "rarity": "Uncommon",
+      "value": 115,
+      "description": "Only the worthy can wield this Intense Eye.",
+      "image": "pirates/intense_eye.png",
+      "category": "Pirates",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 76
+    },
+    {
+      "name": "Powerful Foot",
+      "id": "item_0295",
+      "rarity": "Uncommon",
+      "value": 124,
+      "description": "Legends say this kingdom item can change destiny.",
+      "image": "kingdom/powerful_foot.png",
+      "category": "Kingdom",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 93
+    },
+    {
+      "name": "Light Cookie",
+      "id": "item_0296",
+      "rarity": "Common",
+      "value": 13,
+      "description": "A common treasure from beyond the stars.",
+      "image": "kingdom/light_cookie.png",
+      "category": "Kingdom",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 7
+    },
+    {
+      "name": "Digital Fire",
+      "id": "item_0297",
+      "rarity": "Common",
+      "value": 45,
+      "description": "Only the worthy can wield this Digital Fire.",
+      "image": "kingdom/digital_fire.png",
+      "category": "Kingdom",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 34
+    },
+    {
+      "name": "Cyber Ice Cream",
+      "id": "item_0298",
+      "rarity": "Uncommon",
+      "value": 144,
+      "description": "A uncommon kingdom item with mysterious powers.",
+      "image": "kingdom/cyber_ice_cream.png",
+      "category": "Kingdom",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 82
+    },
+    {
+      "name": "Mechanical Potato",
+      "id": "item_0299",
+      "rarity": "Common",
+      "value": 45,
+      "description": "Legends say this kingdom item can change destiny.",
+      "image": "kingdom/mechanical_potato.png",
+      "category": "Kingdom",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 25
+    },
+    {
+      "name": "Golden Chocolate",
+      "id": "item_0300",
+      "rarity": "Rare",
+      "value": 412,
+      "description": "Legends say this kingdom item can change destiny.",
+      "image": "kingdom/golden_chocolate.png",
+      "category": "Kingdom",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 328
+    },
+    {
+      "name": "Moon Noodle",
+      "id": "item_0301",
+      "rarity": "Mythic",
+      "value": 27456,
+      "description": "This Moon Noodle is highly sought after by collectors.",
+      "image": "kingdom/moon_noodle.png",
+      "category": "Kingdom",
+      "box": [
+        "myth",
+        "cosmic",
+        "secret"
+      ],
+      "sell_price": 21566
+    },
+    {
+      "name": "Cyber Pie",
+      "id": "item_0302",
+      "rarity": "Common",
+      "value": 4,
+      "description": "This Cyber Pie is highly sought after by collectors.",
+      "image": "kingdom/cyber_pie.png",
+      "category": "Kingdom",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 2
+    },
+    {
+      "name": "Shadow Keyboard",
+      "id": "item_0303",
+      "rarity": "Rare",
+      "value": 473,
+      "description": "Only the worthy can wield this Shadow Keyboard.",
+      "image": "kingdom/shadow_keyboard.png",
+      "category": "Kingdom",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 255
+    },
+    {
+      "name": "Time Scale",
+      "id": "item_0304",
+      "rarity": "Uncommon",
+      "value": 94,
+      "description": "A rare find from the Kingdom realm.",
+      "image": "kingdom/time_scale.png",
+      "category": "Kingdom",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 64
+    },
+    {
+      "name": "Rainbow Mushroom",
+      "id": "item_0305",
+      "rarity": "Celestial",
+      "value": 3052275,
+      "description": "Only the worthy can wield this Rainbow Mushroom.",
+      "image": "random objects/rainbow_mushroom.png",
+      "category": "Random Objects",
+      "box": [
+        "cosmic",
+        "secret"
+      ],
+      "sell_price": 2201149
+    },
+    {
+      "name": "Infinite Book",
+      "id": "item_0306",
+      "rarity": "Common",
+      "value": 27,
+      "description": "A rare find from the Random Objects realm.",
+      "image": "random objects/infinite_book.png",
+      "category": "Random Objects",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 20
+    },
+    {
+      "name": "Orderly Chest",
+      "id": "item_0307",
+      "rarity": "Uncommon",
+      "value": 140,
+      "description": "A uncommon treasure from beyond the stars.",
+      "image": "random objects/orderly_chest.png",
+      "category": "Random Objects",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 111
+    },
+    {
+      "name": "Cosmic Roll",
+      "id": "item_0308",
+      "rarity": "Uncommon",
+      "value": 141,
+      "description": "Only the worthy can wield this Cosmic Roll.",
+      "image": "random objects/cosmic_roll.png",
+      "category": "Random Objects",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 70
+    },
+    {
+      "name": "Mini Coin",
+      "id": "item_0309",
+      "rarity": "Common",
+      "value": 44,
+      "description": "This Mini Coin is highly sought after by collectors.",
+      "image": "random objects/mini_coin.png",
+      "category": "Random Objects",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 33
+    },
+    {
+      "name": "Shadow Vegetable",
+      "id": "item_0310",
+      "rarity": "Common",
+      "value": 28,
+      "description": "Only the worthy can wield this Shadow Vegetable.",
+      "image": "random objects/shadow_vegetable.png",
+      "category": "Random Objects",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 16
+    },
+    {
+      "name": "Divine Coffee",
+      "id": "item_0311",
+      "rarity": "Uncommon",
+      "value": 118,
+      "description": "Ancient texts mention this random objects artifact.",
+      "image": "random objects/divine_coffee.png",
+      "category": "Random Objects",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 74
+    },
+    {
+      "name": "King Cat",
+      "id": "item_0312",
+      "rarity": "Common",
+      "value": 46,
+      "description": "A rare find from the Random Objects realm.",
+      "image": "random objects/king_cat.png",
+      "category": "Random Objects",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 31
+    },
+    {
+      "name": "Quantum Hand",
+      "id": "item_0313",
+      "rarity": "Epic",
+      "value": 692,
+      "description": "Ancient texts mention this random objects artifact.",
+      "image": "random objects/quantum_hand.png",
+      "category": "Random Objects",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 346
+    },
+    {
+      "name": "Sacred Ice",
+      "id": "item_0314",
+      "rarity": "Epic",
+      "value": 1001,
+      "description": "A rare find from the Funny Objects realm.",
+      "image": "funny objects/sacred_ice.png",
+      "category": "Funny Objects",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 636
+    },
+    {
+      "name": "Rainbow Lantern",
+      "id": "item_0315",
+      "rarity": "Common",
+      "value": 37,
+      "description": "A common treasure from beyond the stars.",
+      "image": "funny objects/rainbow_lantern.png",
+      "category": "Funny Objects",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 27
+    },
+    {
+      "name": "Galaxy Scale",
+      "id": "item_0316",
+      "rarity": "Rare",
+      "value": 216,
+      "description": "Only the worthy can wield this Galaxy Scale.",
+      "image": "funny objects/galaxy_scale.png",
+      "category": "Funny Objects",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 159
+    },
+    {
+      "name": "Mild Nut",
+      "id": "item_0317",
+      "rarity": "Uncommon",
+      "value": 131,
+      "description": "A uncommon funny objects item with mysterious powers.",
+      "image": "funny objects/mild_nut.png",
+      "category": "Funny Objects",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 68
+    },
+    {
+      "name": "Alien Lantern",
+      "id": "item_0318",
+      "rarity": "Common",
+      "value": 26,
+      "description": "A common treasure from beyond the stars.",
+      "image": "funny objects/alien_lantern.png",
+      "category": "Funny Objects",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 15
+    },
+    {
+      "name": "Galaxy Pizza",
+      "id": "item_0319",
+      "rarity": "Common",
+      "value": 37,
+      "description": "A rare find from the Funny Objects realm.",
+      "image": "funny objects/galaxy_pizza.png",
+      "category": "Funny Objects",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 20
+    },
+    {
+      "name": "Magical Key",
+      "id": "item_0320",
+      "rarity": "Common",
+      "value": 31,
+      "description": "A common funny objects item with mysterious powers.",
+      "image": "funny objects/magical_key.png",
+      "category": "Funny Objects",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 17
+    },
+    {
+      "name": "Quantum Duck",
+      "id": "item_0321",
+      "rarity": "Common",
+      "value": 15,
+      "description": "Only the worthy can wield this Quantum Duck.",
+      "image": "funny objects/quantum_duck.png",
+      "category": "Funny Objects",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 7
+    },
+    {
+      "name": "Crystal Fish",
+      "id": "item_0322",
+      "rarity": "Epic",
+      "value": 768,
+      "description": "A epic funny objects item with mysterious powers.",
+      "image": "funny objects/crystal_fish.png",
+      "category": "Funny Objects",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 398
+    },
+    {
+      "name": "Free Pizza",
+      "id": "item_0323",
+      "rarity": "Ancient",
+      "value": 188287,
+      "description": "A ancient impossible objects item with mysterious powers.",
+      "image": "impossible objects/free_pizza.png",
+      "category": "Impossible Objects",
+      "box": [
+        "myth",
+        "cosmic",
+        "secret"
+      ],
+      "sell_price": 144122
+    },
+    {
+      "name": "Time Machine",
+      "id": "item_0324",
+      "rarity": "Epic",
+      "value": 800,
+      "description": "A epic treasure from beyond the stars.",
+      "image": "impossible objects/time_machine.png",
+      "category": "Impossible Objects",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 545
+    },
+    {
+      "name": "Rainbow Dragon Egg",
+      "id": "item_0325",
+      "rarity": "Epic",
+      "value": 1491,
+      "description": "A epic treasure from beyond the stars.",
+      "image": "impossible objects/rainbow_dragon_egg.png",
+      "category": "Impossible Objects",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 796
+    },
+    {
+      "name": "Rainbow Water",
+      "id": "item_0326",
+      "rarity": "Legendary",
+      "value": 9927,
+      "description": "Legends say this impossible objects item can change destiny.",
+      "image": "impossible objects/rainbow_water.png",
+      "category": "Impossible Objects",
+      "box": [
+        "legendary",
+        "myth",
+        "fantasy",
+        "cosmic",
+        "robot"
+      ],
+      "sell_price": 6159
+    },
+    {
+      "name": "Neon Moon",
+      "id": "item_0327",
+      "rarity": "Legendary",
+      "value": 8832,
+      "description": "Ancient texts mention this impossible objects artifact.",
+      "image": "impossible objects/neon_moon.png",
+      "category": "Impossible Objects",
+      "box": [
+        "legendary",
+        "myth",
+        "fantasy",
+        "cosmic",
+        "robot"
+      ],
+      "sell_price": 5112
+    },
+    {
+      "name": "Moon Cake",
+      "id": "item_0328",
+      "rarity": "Epic",
+      "value": 1314,
+      "description": "This Moon Cake is highly sought after by collectors.",
+      "image": "impossible objects/moon_cake.png",
+      "category": "Impossible Objects",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 969
+    },
+    {
+      "name": "Quantum Tart",
+      "id": "item_0329",
+      "rarity": "Uncommon",
+      "value": 62,
+      "description": "A uncommon impossible objects item with mysterious powers.",
+      "image": "impossible objects/quantum_tart.png",
+      "category": "Impossible Objects",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 42
+    },
+    {
+      "name": "Flying Grain",
+      "id": "item_0330",
+      "rarity": "Common",
+      "value": 43,
+      "description": "This Flying Grain is highly sought after by collectors.",
+      "image": "impossible objects/flying_grain.png",
+      "category": "Impossible Objects",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 30
+    },
+    {
+      "name": "Tame Key",
+      "id": "item_0331",
+      "rarity": "Rare",
+      "value": 203,
+      "description": "A rare treasure from beyond the stars.",
+      "image": "impossible objects/tame_key.png",
+      "category": "Impossible Objects",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 160
+    },
+    {
+      "name": "Mystic Scale",
+      "id": "item_0332",
+      "rarity": "Rare",
+      "value": 428,
+      "description": "Ancient texts mention this impossible objects artifact.",
+      "image": "impossible objects/mystic_scale.png",
+      "category": "Impossible Objects",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 260
+    },
+    {
+      "name": "Ancient Flower",
+      "id": "item_0333",
+      "rarity": "Uncommon",
+      "value": 87,
+      "description": "The Ancient Flower glows with uncommon energy.",
+      "image": "impossible objects/ancient_flower.png",
+      "category": "Impossible Objects",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 52
+    },
+    {
+      "name": "Neon Horn",
+      "id": "item_0334",
+      "rarity": "Common",
+      "value": 11,
+      "description": "A common impossible objects item with mysterious powers.",
+      "image": "impossible objects/neon_horn.png",
+      "category": "Impossible Objects",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 5
+    },
+    {
+      "name": "Haunted Key",
+      "id": "item_0335",
+      "rarity": "Uncommon",
+      "value": 54,
+      "description": "A rare find from the Cosmic Objects realm.",
+      "image": "cosmic objects/haunted_key.png",
+      "category": "Cosmic Objects",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 34
+    },
+    {
+      "name": "Infinite Amulet",
+      "id": "item_0336",
+      "rarity": "Epic",
+      "value": 1291,
+      "description": "A epic treasure from beyond the stars.",
+      "image": "cosmic objects/infinite_amulet.png",
+      "category": "Cosmic Objects",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 832
+    },
+    {
+      "name": "Elemental Cat",
+      "id": "item_0337",
+      "rarity": "Uncommon",
+      "value": 78,
+      "description": "A uncommon cosmic objects item with mysterious powers.",
+      "image": "cosmic objects/elemental_cat.png",
+      "category": "Cosmic Objects",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 53
+    },
+    {
+      "name": "Cyber Pillow",
+      "id": "item_0338",
+      "rarity": "Epic",
+      "value": 1643,
+      "description": "A epic treasure from beyond the stars.",
+      "image": "cosmic objects/cyber_pillow.png",
+      "category": "Cosmic Objects",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 957
+    },
+    {
+      "name": "Cosmic Hand",
+      "id": "item_0339",
+      "rarity": "Epic",
+      "value": 573,
+      "description": "This Cosmic Hand is highly sought after by collectors.",
+      "image": "cosmic objects/cosmic_hand.png",
+      "category": "Cosmic Objects",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 390
+    },
+    {
+      "name": "Tame Pizza",
+      "id": "item_0340",
+      "rarity": "Uncommon",
+      "value": 76,
+      "description": "A uncommon cosmic objects item with mysterious powers.",
+      "image": "cosmic objects/tame_pizza.png",
+      "category": "Cosmic Objects",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 40
+    },
+    {
+      "name": "Organic Roll",
+      "id": "item_0341",
+      "rarity": "Common",
+      "value": 9,
+      "description": "The Organic Roll glows with common energy.",
+      "image": "cosmic objects/organic_roll.png",
+      "category": "Cosmic Objects",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 5
+    },
+    {
+      "name": "Moon Amulet",
+      "id": "item_0342",
+      "rarity": "Mythic",
+      "value": 36154,
+      "description": "A mythic cosmic objects item with mysterious powers.",
+      "image": "cosmic objects/moon_amulet.png",
+      "category": "Cosmic Objects",
+      "box": [
+        "myth",
+        "cosmic",
+        "secret"
+      ],
+      "sell_price": 20855
+    },
+    {
+      "name": "Ghost Leaf",
+      "id": "item_0343",
+      "rarity": "Epic",
+      "value": 1991,
+      "description": "Only the worthy can wield this Ghost Leaf.",
+      "image": "cosmic objects/ghost_leaf.png",
+      "category": "Cosmic Objects",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 1386
+    },
+    {
+      "name": "Golden Potato",
+      "id": "item_0344",
+      "rarity": "Legendary",
+      "value": 9586,
+      "description": "A special legendary food item.",
+      "image": "food/golden_potato.png",
+      "category": "Food",
+      "box": [
+        "legendary",
+        "myth",
+        "fantasy",
+        "cosmic",
+        "robot"
+      ],
+      "sell_price": 6278
+    },
+    {
+      "name": "Rainbow Duck",
+      "id": "item_0345",
+      "rarity": "Epic",
+      "value": 1433,
+      "description": "A special epic animals item.",
+      "image": "animals/rainbow_duck.png",
+      "category": "Animals",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 1072
+    },
+    {
+      "name": "Cosmic Cat",
+      "id": "item_0346",
+      "rarity": "Mythic",
+      "value": 37867,
+      "description": "A special mythic animals item.",
+      "image": "animals/cosmic_cat.png",
+      "category": "Animals",
+      "box": [
+        "myth",
+        "cosmic",
+        "secret"
+      ],
+      "sell_price": 23692
+    },
+    {
+      "name": "Mini Black Hole",
+      "id": "item_0347",
+      "rarity": "Celestial",
+      "value": 1547480,
+      "description": "A special celestial space item.",
+      "image": "space/mini_black_hole.png",
+      "category": "Space",
+      "box": [
+        "cosmic",
+        "secret"
+      ],
+      "sell_price": 1146958
+    },
+    {
+      "name": "Dragon Egg",
+      "id": "item_0348",
+      "rarity": "Legendary",
+      "value": 8595,
+      "description": "A special legendary fantasy item.",
+      "image": "fantasy/dragon_egg.png",
+      "category": "Fantasy",
+      "box": [
+        "legendary",
+        "myth",
+        "fantasy",
+        "cosmic",
+        "robot"
+      ],
+      "sell_price": 4988
+    },
+    {
+      "name": "Invisible Pizza",
+      "id": "item_0349",
+      "rarity": "Rare",
+      "value": 281,
+      "description": "A special rare food item.",
+      "image": "food/invisible_pizza.png",
+      "category": "Food",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 144
+    },
+    {
+      "name": "Galaxy Fish",
+      "id": "item_0350",
+      "rarity": "Epic",
+      "value": 1022,
+      "description": "A special epic ocean item.",
+      "image": "ocean/galaxy_fish.png",
+      "category": "Ocean",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 618
+    },
+    {
+      "name": "Quantum Banana",
+      "id": "item_0351",
+      "rarity": "Ancient",
+      "value": 86074,
+      "description": "A special ancient food item.",
+      "image": "food/quantum_banana.png",
+      "category": "Food",
+      "box": [
+        "myth",
+        "cosmic",
+        "secret"
+      ],
+      "sell_price": 50117
+    },
+    {
+      "name": "Robot Frog",
+      "id": "item_0352",
+      "rarity": "Rare",
+      "value": 347,
+      "description": "A special rare robots item.",
+      "image": "robots/robot_frog.png",
+      "category": "Robots",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 191
+    },
+    {
+      "name": "Magic Spoon",
+      "id": "item_0353",
+      "rarity": "Uncommon",
+      "value": 57,
+      "description": "A special uncommon magic item.",
+      "image": "magic/magic_spoon.png",
+      "category": "Magic",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 36
+    },
+    {
+      "name": "King Bread",
+      "id": "item_0354",
+      "rarity": "Epic",
+      "value": 1520,
+      "description": "A special epic food item.",
+      "image": "food/king_bread.png",
+      "category": "Food",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 1085
+    },
+    {
+      "name": "Alien Coffee",
+      "id": "item_0355",
+      "rarity": "Rare",
+      "value": 264,
+      "description": "A special rare food item.",
+      "image": "food/alien_coffee.png",
+      "category": "Food",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 197
+    },
+    {
+      "name": "Ghost Pillow",
+      "id": "item_0356",
+      "rarity": "Uncommon",
+      "value": 78,
+      "description": "A special uncommon funny objects item.",
+      "image": "funny objects/ghost_pillow.png",
+      "category": "Funny Objects",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 61
+    },
+    {
+      "name": "Ancient Keyboard",
+      "id": "item_0357",
+      "rarity": "Common",
+      "value": 14,
+      "description": "A special common technology item.",
+      "image": "technology/ancient_keyboard.png",
+      "category": "Technology",
+      "box": [
+        "basic",
+        "rare",
+        "food",
+        "meme",
+        "animal",
+        "christmas"
+      ],
+      "sell_price": 8
+    },
+    {
+      "name": "Legendary Rubber Duck",
+      "id": "item_0358",
+      "rarity": "Legendary",
+      "value": 7541,
+      "description": "A special legendary funny objects item.",
+      "image": "funny objects/legendary_rubber_duck.png",
+      "category": "Funny Objects",
+      "box": [
+        "legendary",
+        "myth",
+        "fantasy",
+        "cosmic",
+        "robot"
+      ],
+      "sell_price": 4902
+    },
+    {
+      "name": "Infinite Noodles",
+      "id": "item_0359",
+      "rarity": "Mythic",
+      "value": 23312,
+      "description": "A special mythic food item.",
+      "image": "food/infinite_noodles.png",
+      "category": "Food",
+      "box": [
+        "myth",
+        "cosmic",
+        "secret"
+      ],
+      "sell_price": 15332
+    },
+    {
+      "name": "Flying Donut",
+      "id": "item_0360",
+      "rarity": "Rare",
+      "value": 443,
+      "description": "A special rare food item.",
+      "image": "food/flying_donut.png",
+      "category": "Food",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 244
+    },
+    {
+      "name": "Volcano Ice Cream",
+      "id": "item_0361",
+      "rarity": "Epic",
+      "value": 1887,
+      "description": "A special epic food item.",
+      "image": "food/volcano_ice_cream.png",
+      "category": "Food",
+      "box": [
+        "epic",
+        "legendary",
+        "fantasy",
+        "robot",
+        "halloween"
+      ],
+      "sell_price": 1367
+    },
+    {
+      "name": "Time Machine",
+      "id": "item_0362",
+      "rarity": "Celestial",
+      "value": 1717597,
+      "description": "A special celestial technology item.",
+      "image": "technology/time_machine.png",
+      "category": "Technology",
+      "box": [
+        "cosmic",
+        "secret"
+      ],
+      "sell_price": 1001997
+    },
+    {
+      "name": "Moon Potato",
+      "id": "item_0363",
+      "rarity": "Rare",
+      "value": 254,
+      "description": "A special rare food item.",
+      "image": "food/moon_potato.png",
+      "category": "Food",
+      "box": [
+        "rare",
+        "epic",
+        "animal",
+        "fantasy",
+        "halloween",
+        "christmas"
+      ],
+      "sell_price": 152
+    }
+  ]
+}
