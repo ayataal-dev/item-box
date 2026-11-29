@@ -17,6 +17,8 @@ class Shop:
     
     def add_coins(self, amount: int) -> bool:
         """Add coins to player balance."""
+        if not isinstance(amount, int) or isinstance(amount, bool) or amount <= 0:
+            return False
         player_data = self.save_manager.load_player_data()
         player_data["coin"] = player_data.get("coin", 0) + amount
         
@@ -29,6 +31,8 @@ class Shop:
     
     def remove_coins(self, amount: int) -> bool:
         """Remove coins from player balance."""
+        if not isinstance(amount, int) or isinstance(amount, bool) or amount <= 0:
+            return False
         player_data = self.save_manager.load_player_data()
         current_balance = player_data.get("coin", 0)
         
@@ -49,6 +53,8 @@ class Shop:
         Purchase box(es).
         Returns (success, message).
         """
+        if not isinstance(quantity, int) or isinstance(quantity, bool) or quantity <= 0:
+            return False, "Quantity must be a positive integer"
         box = self.box_system.get_box_by_id(box_id)
         if not box:
             return False, "Box not found"
@@ -83,6 +89,8 @@ class Shop:
     
     def can_afford_box(self, box_id: str, quantity: int = 1) -> bool:
         """Check if player can afford box(es)."""
+        if not isinstance(quantity, int) or isinstance(quantity, bool) or quantity <= 0:
+            return False
         box = self.box_system.get_box_by_id(box_id)
         if not box:
             return False
