@@ -7,13 +7,15 @@ from typing import Dict, Any, Optional
 class SaveManager:
     """Manages saving and loading player data from JSON files."""
     
-    def __init__(self, save_dir: str = "database"):
-        self.save_dir = save_dir
-        self.player_file = os.path.join(save_dir, "player.json")
-        self.items_file = os.path.join(save_dir, "items.json")
-        self.boxes_file = os.path.join(save_dir, "boxes.json")
-        self.achievements_file = os.path.join(save_dir, "achievements.json")
-        self.rarities_file = os.path.join(save_dir, "rarities.json")
+    def __init__(self, save_dir: Optional[str] = None):
+        self.save_dir = save_dir if save_dir is not None else os.path.join(
+            os.path.dirname(os.path.abspath(__file__)), "database"
+        )
+        self.player_file = os.path.join(self.save_dir, "player.json")
+        self.items_file = os.path.join(self.save_dir, "items.json")
+        self.boxes_file = os.path.join(self.save_dir, "boxes.json")
+        self.achievements_file = os.path.join(self.save_dir, "achievements.json")
+        self.rarities_file = os.path.join(self.save_dir, "rarities.json")
         
         # Cache for loaded data
         self._items_cache = None
