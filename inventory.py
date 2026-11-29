@@ -17,6 +17,8 @@ class Inventory:
     
     def add_item(self, item_id: str, count: int = 1) -> bool:
         """Add item(s) to inventory."""
+        if not isinstance(count, int) or isinstance(count, bool) or count <= 0:
+            return False
         player_data = self.save_manager.load_player_data()
         inventory = player_data.get("inventory", {})
         
@@ -27,6 +29,8 @@ class Inventory:
     
     def remove_item(self, item_id: str, count: int = 1) -> bool:
         """Remove item(s) from inventory."""
+        if not isinstance(count, int) or isinstance(count, bool) or count <= 0:
+            return False
         player_data = self.save_manager.load_player_data()
         inventory = player_data.get("inventory", {})
         
@@ -120,6 +124,8 @@ class Inventory:
         """
         Sell item(s) and return (success, coins_earned).
         """
+        if not isinstance(count, int) or isinstance(count, bool) or count <= 0:
+            return False, 0
         item = self.box_system.get_item_by_id(item_id)
         if not item:
             return False, 0
