@@ -129,9 +129,10 @@ class Shop:
         Claim daily reward.
         Returns (success, reward_amount, message).
         """
-        from datetime import datetime, date
+        from copy import deepcopy
+        from datetime import date
         
-        player_data = self.save_manager.load_player_data()
+        player_data = deepcopy(self.save_manager.load_player_data())
         daily_reward = player_data.get("daily_reward", {})
         stats = player_data.get("statistics", {})
         
@@ -158,8 +159,9 @@ class Shop:
         streak_bonus = min(streak * 50, 500)  # Max 500 bonus
         total_reward = base_reward + streak_bonus
         
-        # Add coins
-        self.add_coins(total_reward)
+        # Save the coin grant and claim marker together.
+        player_data["coin"] = player_data.get("coin", 0) + total_reward
+        stats["total_coin_earned"] = stats.get("total_coin_earned", 0) + total_reward
         
         # Update daily reward info
         daily_reward["last_claimed"] = today
@@ -171,7 +173,8 @@ class Shop:
         stats["daily_streak"] = streak
         player_data["statistics"] = stats
         
-        self.save_manager.save_player_data(player_data)
+        if not self.save_manager.save_player_data(player_data):
+            return False, 0, "Failed to save daily reward"
         
         return True, total_reward, f"Claimed daily reward: {total_reward} coins (Streak: {streak})"
     
@@ -190,7 +193,11 @@ class Shop:
         
         # Calculate next reward
         base_reward = 100
-        next_streak = streak + 1 if can_claim or last_claimed == today else 1
+        try:
+            days_since_claim = (date.today() - date.fromisoformat(last_claimed)).days if last_claimed else None
+        except ValueError:
+            days_since_claim = None
+        next_streak = streak + 1 if days_since_claim in (0, 1) else 1
         streak_bonus = min(next_streak * 50, 500)
         next_reward = base_reward + streak_bonus
         
