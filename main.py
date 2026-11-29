@@ -2,6 +2,7 @@ import customtkinter as ctk
 from datetime import datetime
 import sys
 import os
+import time
 
 # Add current directory to path for imports
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -74,8 +75,9 @@ class RandomBoxSimulator:
         player_data["session_start"] = datetime.now().isoformat()
         self.save_manager.save_player_data(player_data)
         
-        # Update play time every minute
-        self.update_play_time()
+        # The first minute is credited only after it has actually elapsed.
+        self._last_play_time_update = time.monotonic()
+        self.root.after(60000, self.update_play_time)
     
     def update_play_time(self):
         """Update play time statistics."""
@@ -83,17 +85,15 @@ class RandomBoxSimulator:
         session_start = player_data.get("session_start")
         
         if session_start:
-            start_time = datetime.fromisoformat(session_start)
-            elapsed_seconds = (datetime.now() - start_time).total_seconds()
-            
-            stats = player_data.get("statistics", {})
-            stats["play_time"] = stats.get("play_time", 0) + 60  # Add 1 minute
-            player_data["statistics"] = stats
-            
-            self.save_manager.save_player_data(player_data)
-            
-            # Check achievements
-            self.achievements.check_all_achievements()
+            elapsed_seconds = int(time.monotonic() - self._last_play_time_update)
+            if elapsed_seconds > 0:
+                self._last_play_time_update += elapsed_seconds
+                stats = player_data.get("statistics", {})
+                stats["play_time"] = stats.get("play_time", 0) + elapsed_seconds
+                player_data["statistics"] = stats
+                self.save_manager.save_player_data(player_data)
+
+                self.achievements.check_all_achievements()
         
         # Schedule next update
         self.root.after(60000, self.update_play_time)
