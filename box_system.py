@@ -90,14 +90,13 @@ class BoxSystem:
             return None
         
         # Determine rarity based on box weights
-        rarity = self._determine_rarity(box)
+        rarity = self._determine_rarity(box, {item["rarity"] for item in eligible_items})
+
+        if rarity is None:
+            return random.choice(eligible_items)
         
         # Filter items by determined rarity
         rarity_items = [item for item in eligible_items if item["rarity"] == rarity]
-        
-        # If no items of this rarity, fall back to any eligible item
-        if not rarity_items:
-            rarity_items = eligible_items
         
         # Select random item
         selected_item = random.choice(rarity_items)
@@ -117,14 +116,16 @@ class BoxSystem:
         
         return eligible
     
-    def _determine_rarity(self, box: Dict) -> str:
-        """Determine rarity based on box's rarity weights."""
-        rarity_weights = box.get("rarity_weights", {})
-        
+    def _determine_rarity(self, box: Dict, eligible_rarities: set[str]) -> Optional[str]:
+        """Choose only rarities that can actually produce an item."""
+        rarity_weights = {
+            rarity: weight for rarity, weight in box.get("rarity_weights", {}).items()
+            if rarity in eligible_rarities and weight > 0
+        }
+
         if not rarity_weights:
-            # Default to Common if no weights specified
-            return "Common"
-        
+            return None
+
         # Convert weights to lists for random.choices
         rarities = list(rarity_weights.keys())
         weights = list(rarity_weights.values())
