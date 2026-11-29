@@ -129,31 +129,32 @@ class Inventory:
         item = self.box_system.get_item_by_id(item_id)
         if not item:
             return False, 0
-        
-        current_count = self.get_item_count(item_id)
+
+        from copy import deepcopy
+        player_data = deepcopy(self.save_manager.load_player_data())
+        inventory = player_data.get("inventory", {})
+        current_count = inventory.get(item_id, 0)
         if current_count < count:
             return False, 0
-        
+
         sell_price = item.get("sell_price", 0)
         total_coins = sell_price * count
-        
-        # Remove item from inventory
-        if self.remove_item(item_id, count):
-            # Add coins to player
-            player_data = self.save_manager.load_player_data()
-            player_data["coin"] = player_data.get("coin", 0) + total_coins
-            
-            # Update statistics
-            stats = player_data.get("statistics", {})
-            stats["items_sold"] = stats.get("items_sold", 0) + count
-            stats["total_sell_value"] = stats.get("total_sell_value", 0) + total_coins
-            stats["total_coin_earned"] = stats.get("total_coin_earned", 0) + total_coins
-            player_data["statistics"] = stats
-            
-            self.save_manager.save_player_data(player_data)
-            return True, total_coins
-        
-        return False, 0
+
+        inventory[item_id] = current_count - count
+        if inventory[item_id] == 0:
+            del inventory[item_id]
+        player_data["inventory"] = inventory
+        player_data["coin"] = player_data.get("coin", 0) + total_coins
+
+        stats = player_data.get("statistics", {})
+        stats["items_sold"] = stats.get("items_sold", 0) + count
+        stats["total_sell_value"] = stats.get("total_sell_value", 0) + total_coins
+        stats["total_coin_earned"] = stats.get("total_coin_earned", 0) + total_coins
+        player_data["statistics"] = stats
+
+        if not self.save_manager.save_player_data(player_data):
+            return False, 0
+        return True, total_coins
     
     def sell_all_duplicates(self) -> int:
         """Sell all duplicate items and return total coins earned."""
